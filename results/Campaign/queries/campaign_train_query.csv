@@ -1,0 +1,1319 @@
+{"groupby_columns": ["STATE"]}
+{"groupby_columns": ["ZIP_CODE"]}
+{"groupby_columns": ["MEMO_TEXT"]}
+{"groupby_columns": ["ENTITY_TP"]}
+{"groupby_columns": ["EMPLOYER"]}
+{"groupby_columns": ["CITY"]}
+{"groupby_columns": ["TRANSACTION_TP"]}
+{"groupby_columns": ["OTHER_ID"]}
+{"groupby_columns": ["IMAGE_NUM"]}
+{"groupby_columns": ["TRANSACTION_AMT"]}
+{"groupby_columns": ["AMNDT_IND"]}
+{"groupby_columns": ["RPT_TP"]}
+{"groupby_columns": ["NAME"]}
+{"groupby_columns": ["TRANSACTION_DT"]}
+{"groupby_columns": ["CMTE_ID"]}
+{"groupby_columns": ["FILE_NUM"]}
+{"groupby_columns": ["TRANSACTION_PGI"]}
+{"groupby_columns": ["TRAN_ID"]}
+{"groupby_columns": ["OCCUPATION"]}
+{"groupby_columns": ["CITY", "ZIP_CODE"]}
+{"groupby_columns": ["RPT_TP", "ZIP_CODE"]}
+{"groupby_columns": ["NAME", "STATE"]}
+{"groupby_columns": ["CITY", "NAME"]}
+{"groupby_columns": ["ENTITY_TP", "OTHER_ID"]}
+{"groupby_columns": ["STATE", "TRANSACTION_AMT"]}
+{"groupby_columns": ["IMAGE_NUM", "STATE"]}
+{"groupby_columns": ["EMPLOYER", "OTHER_ID"]}
+{"groupby_columns": ["EMPLOYER", "TRANSACTION_AMT"]}
+{"groupby_columns": ["AMNDT_IND", "TRANSACTION_TP"]}
+{"groupby_columns": ["CMTE_ID", "IMAGE_NUM"]}
+{"groupby_columns": ["STATE", "TRAN_ID"]}
+{"groupby_columns": ["ENTITY_TP", "FILE_NUM"]}
+{"groupby_columns": ["NAME", "RPT_TP"]}
+{"groupby_columns": ["CITY", "OTHER_ID"]}
+{"groupby_columns": ["AMNDT_IND", "NAME"]}
+{"groupby_columns": ["EMPLOYER", "TRANSACTION_TP"]}
+{"groupby_columns": ["NAME", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "FILE_NUM"]}
+{"groupby_columns": ["MEMO_TEXT", "NAME"]}
+{"groupby_columns": ["TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["FILE_NUM", "TRANSACTION_PGI"]}
+{"groupby_columns": ["IMAGE_NUM", "ZIP_CODE"]}
+{"groupby_columns": ["MEMO_TEXT", "TRAN_ID"]}
+{"groupby_columns": ["CMTE_ID", "STATE"]}
+{"groupby_columns": ["AMNDT_IND", "OTHER_ID"]}
+{"groupby_columns": ["ENTITY_TP", "IMAGE_NUM"]}
+{"groupby_columns": ["NAME", "OTHER_ID"]}
+{"groupby_columns": ["TRANSACTION_AMT", "ZIP_CODE"]}
+{"groupby_columns": ["OTHER_ID", "STATE"]}
+{"groupby_columns": ["CITY", "IMAGE_NUM"]}
+{"groupby_columns": ["IMAGE_NUM", "RPT_TP"]}
+{"groupby_columns": ["CITY", "EMPLOYER"]}
+{"groupby_columns": ["OTHER_ID", "TRANSACTION_PGI"]}
+{"groupby_columns": ["IMAGE_NUM", "TRANSACTION_TP"]}
+{"groupby_columns": ["CMTE_ID", "ENTITY_TP"]}
+{"groupby_columns": ["CITY", "FILE_NUM"]}
+{"groupby_columns": ["IMAGE_NUM", "NAME"]}
+{"groupby_columns": ["ENTITY_TP", "TRANSACTION_PGI"]}
+{"groupby_columns": ["TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["IMAGE_NUM", "TRAN_ID"]}
+{"groupby_columns": ["TRANSACTION_DT", "TRANSACTION_TP"]}
+{"groupby_columns": ["MEMO_TEXT", "OCCUPATION"]}
+{"groupby_columns": ["FILE_NUM", "RPT_TP"]}
+{"groupby_columns": ["OTHER_ID", "ZIP_CODE"]}
+{"groupby_columns": ["IMAGE_NUM", "MEMO_TEXT"]}
+{"groupby_columns": ["FILE_NUM", "TRANSACTION_TP"]}
+{"groupby_columns": ["TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["RPT_TP", "TRANSACTION_DT"]}
+{"groupby_columns": ["OCCUPATION", "TRANSACTION_PGI"]}
+{"groupby_columns": ["FILE_NUM", "NAME"]}
+{"groupby_columns": ["CITY", "TRANSACTION_PGI"]}
+{"groupby_columns": ["TRANSACTION_AMT", "TRANSACTION_TP"]}
+{"groupby_columns": ["FILE_NUM", "MEMO_TEXT"]}
+{"groupby_columns": ["CMTE_ID", "TRANSACTION_TP"]}
+{"groupby_columns": ["CMTE_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY"]}
+{"groupby_columns": ["NAME", "TRANSACTION_DT"]}
+{"groupby_columns": ["MEMO_TEXT", "STATE"]}
+{"groupby_columns": ["OCCUPATION", "STATE"]}
+{"groupby_columns": ["OTHER_ID", "RPT_TP"]}
+{"groupby_columns": ["OTHER_ID", "TRANSACTION_TP"]}
+{"groupby_columns": ["TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["RPT_TP", "STATE"]}
+{"groupby_columns": ["IMAGE_NUM", "OCCUPATION"]}
+{"groupby_columns": ["TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["OCCUPATION", "TRANSACTION_AMT"]}
+{"groupby_columns": ["ENTITY_TP", "NAME"]}
+{"groupby_columns": ["OCCUPATION", "RPT_TP"]}
+{"groupby_columns": ["FILE_NUM", "OCCUPATION"]}
+{"groupby_columns": ["EMPLOYER", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "TRANSACTION_AMT"]}
+{"groupby_columns": ["CITY", "CMTE_ID"]}
+{"groupby_columns": ["OCCUPATION", "TRANSACTION_TP"]}
+{"groupby_columns": ["CITY", "RPT_TP"]}
+{"groupby_columns": ["OCCUPATION", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "ENTITY_TP"]}
+{"groupby_columns": ["ENTITY_TP", "MEMO_TEXT"]}
+{"groupby_columns": ["TRANSACTION_AMT", "TRANSACTION_DT"]}
+{"groupby_columns": ["CITY", "TRANSACTION_TP"]}
+{"groupby_columns": ["CMTE_ID", "MEMO_TEXT", "OTHER_ID"]}
+{"groupby_columns": ["ENTITY_TP", "OTHER_ID", "TRANSACTION_AMT"]}
+{"groupby_columns": ["CITY", "TRANSACTION_DT", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "MEMO_TEXT", "RPT_TP"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "NAME", "ZIP_CODE"]}
+{"groupby_columns": ["ENTITY_TP", "IMAGE_NUM", "OCCUPATION"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "RPT_TP"]}
+{"groupby_columns": ["MEMO_TEXT", "TRANSACTION_DT", "TRANSACTION_PGI"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "TRAN_ID"]}
+{"groupby_columns": ["TRANSACTION_DT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "RPT_TP", "TRANSACTION_AMT"]}
+{"groupby_columns": ["CMTE_ID", "IMAGE_NUM", "MEMO_TEXT"]}
+{"groupby_columns": ["NAME", "OCCUPATION", "ZIP_CODE"]}
+{"groupby_columns": ["FILE_NUM", "RPT_TP", "TRAN_ID"]}
+{"groupby_columns": ["EMPLOYER", "FILE_NUM", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "TRANSACTION_AMT", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "ENTITY_TP", "FILE_NUM"]}
+{"groupby_columns": ["MEMO_TEXT", "OCCUPATION", "TRANSACTION_PGI"]}
+{"groupby_columns": ["EMPLOYER", "IMAGE_NUM", "OCCUPATION"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "OTHER_ID"]}
+{"groupby_columns": ["AMNDT_IND", "OTHER_ID", "TRANSACTION_PGI"]}
+{"groupby_columns": ["ENTITY_TP", "OTHER_ID", "TRANSACTION_DT"]}
+{"groupby_columns": ["ENTITY_TP", "OCCUPATION", "TRANSACTION_AMT"]}
+{"groupby_columns": ["EMPLOYER", "MEMO_TEXT", "NAME"]}
+{"groupby_columns": ["ENTITY_TP", "MEMO_TEXT", "RPT_TP"]}
+{"groupby_columns": ["FILE_NUM", "MEMO_TEXT", "STATE"]}
+{"groupby_columns": ["CMTE_ID", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["CMTE_ID", "IMAGE_NUM", "OCCUPATION"]}
+{"groupby_columns": ["CITY", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "IMAGE_NUM", "ZIP_CODE"]}
+{"groupby_columns": ["ENTITY_TP", "FILE_NUM", "TRANSACTION_PGI"]}
+{"groupby_columns": ["CMTE_ID", "FILE_NUM", "TRAN_ID"]}
+{"groupby_columns": ["CMTE_ID", "ENTITY_TP", "RPT_TP"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "TRANSACTION_AMT"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "TRANSACTION_PGI"]}
+{"groupby_columns": ["IMAGE_NUM", "NAME", "TRAN_ID"]}
+{"groupby_columns": ["IMAGE_NUM", "OCCUPATION", "STATE"]}
+{"groupby_columns": ["CITY", "STATE", "TRANSACTION_TP"]}
+{"groupby_columns": ["NAME", "TRANSACTION_DT", "TRANSACTION_TP"]}
+{"groupby_columns": ["CITY", "NAME", "OTHER_ID"]}
+{"groupby_columns": ["EMPLOYER", "OTHER_ID", "TRANSACTION_DT"]}
+{"groupby_columns": ["STATE", "TRANSACTION_DT", "TRANSACTION_TP"]}
+{"groupby_columns": ["CMTE_ID", "OCCUPATION", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "OTHER_ID", "STATE"]}
+{"groupby_columns": ["STATE", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "TRANSACTION_AMT", "TRAN_ID"]}
+{"groupby_columns": ["RPT_TP", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "IMAGE_NUM", "OCCUPATION"]}
+{"groupby_columns": ["OTHER_ID", "TRANSACTION_DT", "TRANSACTION_PGI"]}
+{"groupby_columns": ["CITY", "NAME", "TRANSACTION_DT"]}
+{"groupby_columns": ["EMPLOYER", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["IMAGE_NUM", "TRANSACTION_AMT", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "FILE_NUM", "MEMO_TEXT"]}
+{"groupby_columns": ["OTHER_ID", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "FILE_NUM", "TRANSACTION_TP"]}
+{"groupby_columns": ["FILE_NUM", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["NAME", "RPT_TP", "TRANSACTION_AMT"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "TRANSACTION_AMT"]}
+{"groupby_columns": ["AMNDT_IND", "ENTITY_TP", "NAME"]}
+{"groupby_columns": ["MEMO_TEXT", "OTHER_ID", "TRANSACTION_TP"]}
+{"groupby_columns": ["FILE_NUM", "IMAGE_NUM", "TRANSACTION_PGI"]}
+{"groupby_columns": ["CITY", "RPT_TP", "STATE"]}
+{"groupby_columns": ["MEMO_TEXT", "RPT_TP", "STATE"]}
+{"groupby_columns": ["IMAGE_NUM", "STATE", "TRANSACTION_PGI"]}
+{"groupby_columns": ["FILE_NUM", "OTHER_ID", "TRAN_ID"]}
+{"groupby_columns": ["MEMO_TEXT", "STATE", "ZIP_CODE"]}
+{"groupby_columns": ["EMPLOYER", "STATE", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "OTHER_ID", "TRAN_ID"]}
+{"groupby_columns": ["ENTITY_TP", "NAME", "OTHER_ID"]}
+{"groupby_columns": ["CMTE_ID", "NAME", "TRAN_ID"]}
+{"groupby_columns": ["NAME", "RPT_TP", "TRAN_ID"]}
+{"groupby_columns": ["OCCUPATION", "TRANSACTION_AMT", "TRANSACTION_PGI"]}
+{"groupby_columns": ["OCCUPATION", "RPT_TP", "TRAN_ID"]}
+{"groupby_columns": ["OTHER_ID", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["IMAGE_NUM", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "FILE_NUM", "OTHER_ID"]}
+{"groupby_columns": ["MEMO_TEXT", "OCCUPATION", "TRANSACTION_DT"]}
+{"groupby_columns": ["IMAGE_NUM", "TRANSACTION_AMT", "TRANSACTION_TP"]}
+{"groupby_columns": ["CITY", "FILE_NUM", "IMAGE_NUM", "TRANSACTION_AMT"]}
+{"groupby_columns": ["CMTE_ID", "IMAGE_NUM", "TRANSACTION_DT", "TRANSACTION_TP"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "OTHER_ID", "STATE"]}
+{"groupby_columns": ["IMAGE_NUM", "NAME", "RPT_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "ENTITY_TP", "TRANSACTION_PGI"]}
+{"groupby_columns": ["CITY", "ENTITY_TP", "OCCUPATION", "TRANSACTION_AMT"]}
+{"groupby_columns": ["AMNDT_IND", "IMAGE_NUM", "MEMO_TEXT", "RPT_TP"]}
+{"groupby_columns": ["ENTITY_TP", "IMAGE_NUM", "OTHER_ID", "TRANSACTION_PGI"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "ENTITY_TP", "OTHER_ID"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["CITY", "FILE_NUM", "IMAGE_NUM", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "RPT_TP", "STATE"]}
+{"groupby_columns": ["OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT"]}
+{"groupby_columns": ["CITY", "IMAGE_NUM", "OTHER_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "MEMO_TEXT", "TRANSACTION_AMT"]}
+{"groupby_columns": ["NAME", "OTHER_ID", "RPT_TP", "STATE"]}
+{"groupby_columns": ["CITY", "OCCUPATION", "STATE", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "FILE_NUM", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "IMAGE_NUM", "TRANSACTION_AMT", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "ENTITY_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "IMAGE_NUM", "OTHER_ID", "STATE"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "STATE", "TRANSACTION_TP"]}
+{"groupby_columns": ["CITY", "FILE_NUM", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "OCCUPATION", "TRANSACTION_DT"]}
+{"groupby_columns": ["IMAGE_NUM", "MEMO_TEXT", "NAME", "STATE"]}
+{"groupby_columns": ["ENTITY_TP", "OTHER_ID", "STATE", "TRANSACTION_TP"]}
+{"groupby_columns": ["CMTE_ID", "STATE", "TRANSACTION_AMT", "TRAN_ID"]}
+{"groupby_columns": ["CMTE_ID", "FILE_NUM", "OCCUPATION", "ZIP_CODE"]}
+{"groupby_columns": ["RPT_TP", "TRANSACTION_AMT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["NAME", "OCCUPATION", "OTHER_ID", "ZIP_CODE"]}
+{"groupby_columns": ["ENTITY_TP", "MEMO_TEXT", "TRANSACTION_AMT", "TRANSACTION_PGI"]}
+{"groupby_columns": ["NAME", "STATE", "TRANSACTION_DT", "ZIP_CODE"]}
+{"groupby_columns": ["EMPLOYER", "OTHER_ID", "STATE", "TRANSACTION_AMT"]}
+{"groupby_columns": ["ENTITY_TP", "FILE_NUM", "NAME", "TRANSACTION_AMT"]}
+{"groupby_columns": ["MEMO_TEXT", "OTHER_ID", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "FILE_NUM", "IMAGE_NUM", "TRANSACTION_DT"]}
+{"groupby_columns": ["FILE_NUM", "NAME", "OCCUPATION", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "ENTITY_TP", "NAME", "TRAN_ID"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "TRANSACTION_DT", "TRAN_ID"]}
+{"groupby_columns": ["ENTITY_TP", "RPT_TP", "STATE", "ZIP_CODE"]}
+{"groupby_columns": ["ENTITY_TP", "FILE_NUM", "OTHER_ID", "TRANSACTION_PGI"]}
+{"groupby_columns": ["CMTE_ID", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["ENTITY_TP", "IMAGE_NUM", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "FILE_NUM", "OCCUPATION", "TRANSACTION_DT"]}
+{"groupby_columns": ["FILE_NUM", "STATE", "TRANSACTION_DT", "TRANSACTION_TP"]}
+{"groupby_columns": ["ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "OCCUPATION"]}
+{"groupby_columns": ["AMNDT_IND", "FILE_NUM", "OTHER_ID", "ZIP_CODE"]}
+{"groupby_columns": ["NAME", "STATE", "TRANSACTION_DT", "TRANSACTION_TP"]}
+{"groupby_columns": ["CITY", "ENTITY_TP", "IMAGE_NUM", "OTHER_ID"]}
+{"groupby_columns": ["EMPLOYER", "IMAGE_NUM", "NAME", "TRANSACTION_PGI"]}
+{"groupby_columns": ["CMTE_ID", "FILE_NUM", "MEMO_TEXT", "OTHER_ID"]}
+{"groupby_columns": ["AMNDT_IND", "ENTITY_TP", "OCCUPATION", "STATE"]}
+{"groupby_columns": ["FILE_NUM", "IMAGE_NUM", "OCCUPATION", "TRANSACTION_PGI"]}
+{"groupby_columns": ["CMTE_ID", "NAME", "STATE", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "TRANSACTION_DT", "TRAN_ID"]}
+{"groupby_columns": ["FILE_NUM", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "MEMO_TEXT", "NAME", "TRANSACTION_PGI"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "NAME", "TRANSACTION_DT"]}
+{"groupby_columns": ["AMNDT_IND", "NAME", "STATE", "TRANSACTION_AMT"]}
+{"groupby_columns": ["MEMO_TEXT", "STATE", "TRANSACTION_AMT", "ZIP_CODE"]}
+{"groupby_columns": ["MEMO_TEXT", "OTHER_ID", "TRANSACTION_AMT", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "OTHER_ID", "TRANSACTION_TP"]}
+{"groupby_columns": ["CITY", "IMAGE_NUM", "MEMO_TEXT", "TRANSACTION_TP"]}
+{"groupby_columns": ["EMPLOYER", "FILE_NUM", "TRANSACTION_DT", "TRANSACTION_TP"]}
+{"groupby_columns": ["EMPLOYER", "IMAGE_NUM", "TRANSACTION_DT", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "MEMO_TEXT", "RPT_TP", "TRANSACTION_AMT"]}
+{"groupby_columns": ["NAME", "RPT_TP", "TRANSACTION_DT", "ZIP_CODE"]}
+{"groupby_columns": ["FILE_NUM", "OTHER_ID", "RPT_TP", "TRANSACTION_PGI"]}
+{"groupby_columns": ["AMNDT_IND", "OCCUPATION", "TRANSACTION_AMT", "ZIP_CODE"]}
+{"groupby_columns": ["ENTITY_TP", "TRANSACTION_DT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["MEMO_TEXT", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "FILE_NUM", "NAME"]}
+{"groupby_columns": ["OCCUPATION", "STATE", "TRANSACTION_AMT", "TRANSACTION_TP"]}
+{"groupby_columns": ["ENTITY_TP", "IMAGE_NUM", "STATE", "TRANSACTION_TP"]}
+{"groupby_columns": ["FILE_NUM", "MEMO_TEXT", "RPT_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "ENTITY_TP", "STATE"]}
+{"groupby_columns": ["CITY", "OCCUPATION", "RPT_TP", "TRANSACTION_PGI"]}
+{"groupby_columns": ["IMAGE_NUM", "OCCUPATION", "OTHER_ID", "RPT_TP"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "OCCUPATION", "TRANSACTION_TP"]}
+{"groupby_columns": ["EMPLOYER", "MEMO_TEXT", "OTHER_ID", "TRANSACTION_DT", "TRANSACTION_TP"]}
+{"groupby_columns": ["MEMO_TEXT", "OCCUPATION", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["FILE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP"]}
+{"groupby_columns": ["ENTITY_TP", "FILE_NUM", "NAME", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "RPT_TP", "TRANSACTION_DT", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "RPT_TP", "TRANSACTION_DT", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "ENTITY_TP", "NAME", "STATE", "TRANSACTION_DT"]}
+{"groupby_columns": ["ENTITY_TP", "NAME", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["ENTITY_TP", "NAME", "OTHER_ID", "TRANSACTION_DT", "TRANSACTION_PGI"]}
+{"groupby_columns": ["EMPLOYER", "NAME", "RPT_TP", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["NAME", "OTHER_ID", "STATE", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["EMPLOYER", "FILE_NUM", "TRANSACTION_AMT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "ENTITY_TP", "TRANSACTION_AMT", "TRANSACTION_TP"]}
+{"groupby_columns": ["ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "TRANSACTION_DT", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "OTHER_ID", "RPT_TP", "TRANSACTION_PGI"]}
+{"groupby_columns": ["CITY", "IMAGE_NUM", "NAME", "STATE", "TRANSACTION_AMT"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "NAME", "TRANSACTION_AMT", "TRANSACTION_TP"]}
+{"groupby_columns": ["EMPLOYER", "MEMO_TEXT", "NAME", "TRANSACTION_AMT", "TRANSACTION_DT"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "ENTITY_TP", "OTHER_ID", "TRANSACTION_DT"]}
+{"groupby_columns": ["CMTE_ID", "ENTITY_TP", "STATE", "TRANSACTION_AMT", "TRAN_ID"]}
+{"groupby_columns": ["ENTITY_TP", "MEMO_TEXT", "STATE", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["CITY", "NAME", "RPT_TP", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "FILE_NUM", "MEMO_TEXT", "RPT_TP", "ZIP_CODE"]}
+{"groupby_columns": ["FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "TRANSACTION_TP"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "MEMO_TEXT", "STATE", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "RPT_TP", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "MEMO_TEXT", "NAME", "TRANSACTION_AMT", "TRANSACTION_DT"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "OCCUPATION", "TRANSACTION_DT"]}
+{"groupby_columns": ["FILE_NUM", "MEMO_TEXT", "NAME", "RPT_TP", "TRANSACTION_AMT"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "IMAGE_NUM", "NAME", "OCCUPATION"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "FILE_NUM", "TRANSACTION_DT", "TRANSACTION_PGI"]}
+{"groupby_columns": ["AMNDT_IND", "IMAGE_NUM", "RPT_TP", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "FILE_NUM", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_DT", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "ENTITY_TP", "TRANSACTION_DT", "TRANSACTION_TP"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "STATE", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "ZIP_CODE"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "TRANSACTION_TP"]}
+{"groupby_columns": ["EMPLOYER", "IMAGE_NUM", "NAME", "OTHER_ID", "RPT_TP"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "OTHER_ID", "RPT_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "ENTITY_TP", "OCCUPATION", "RPT_TP", "TRANSACTION_PGI"]}
+{"groupby_columns": ["AMNDT_IND", "ENTITY_TP", "MEMO_TEXT", "NAME", "TRANSACTION_DT"]}
+{"groupby_columns": ["NAME", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_TP"]}
+{"groupby_columns": ["CMTE_ID", "FILE_NUM", "NAME", "OCCUPATION", "TRANSACTION_DT"]}
+{"groupby_columns": ["FILE_NUM", "OCCUPATION", "OTHER_ID", "TRANSACTION_DT", "TRANSACTION_TP"]}
+{"groupby_columns": ["CMTE_ID", "ENTITY_TP", "IMAGE_NUM", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "STATE", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["IMAGE_NUM", "NAME", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "MEMO_TEXT", "TRANSACTION_AMT", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "ENTITY_TP", "MEMO_TEXT", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "ENTITY_TP", "IMAGE_NUM", "RPT_TP"]}
+{"groupby_columns": ["AMNDT_IND", "STATE", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "MEMO_TEXT", "OCCUPATION", "STATE", "TRANSACTION_PGI"]}
+{"groupby_columns": ["ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "TRANSACTION_AMT", "TRANSACTION_PGI"]}
+{"groupby_columns": ["AMNDT_IND", "OCCUPATION", "RPT_TP", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["IMAGE_NUM", "NAME", "OCCUPATION", "TRANSACTION_DT", "TRAN_ID"]}
+{"groupby_columns": ["EMPLOYER", "NAME", "RPT_TP", "STATE", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "ENTITY_TP", "IMAGE_NUM", "NAME"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "FILE_NUM", "NAME", "OTHER_ID"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME"]}
+{"groupby_columns": ["ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "RPT_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "NAME"]}
+{"groupby_columns": ["CITY", "NAME", "OCCUPATION", "TRANSACTION_DT", "ZIP_CODE"]}
+{"groupby_columns": ["ENTITY_TP", "NAME", "OCCUPATION", "RPT_TP", "TRANSACTION_AMT"]}
+{"groupby_columns": ["IMAGE_NUM", "MEMO_TEXT", "STATE", "TRANSACTION_DT", "TRAN_ID"]}
+{"groupby_columns": ["FILE_NUM", "OCCUPATION", "OTHER_ID", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["FILE_NUM", "RPT_TP", "STATE", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "TRANSACTION_AMT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "ENTITY_TP", "NAME", "RPT_TP", "TRANSACTION_AMT"]}
+{"groupby_columns": ["AMNDT_IND", "ENTITY_TP", "FILE_NUM", "STATE", "TRANSACTION_DT"]}
+{"groupby_columns": ["FILE_NUM", "MEMO_TEXT", "STATE", "TRANSACTION_AMT", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "OCCUPATION", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["ENTITY_TP", "IMAGE_NUM", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP"]}
+{"groupby_columns": ["IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "STATE", "TRANSACTION_AMT"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "FILE_NUM", "MEMO_TEXT", "TRANSACTION_AMT"]}
+{"groupby_columns": ["ENTITY_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "STATE"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "IMAGE_NUM", "STATE", "TRANSACTION_TP"]}
+{"groupby_columns": ["CMTE_ID", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "TRAN_ID"]}
+{"groupby_columns": ["ENTITY_TP", "IMAGE_NUM", "OCCUPATION", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "MEMO_TEXT", "OCCUPATION", "RPT_TP"]}
+{"groupby_columns": ["CITY", "FILE_NUM", "MEMO_TEXT", "RPT_TP", "STATE", "TRAN_ID"]}
+{"groupby_columns": ["RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["EMPLOYER", "NAME", "OCCUPATION", "RPT_TP", "STATE", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "OTHER_ID", "RPT_TP", "TRANSACTION_DT", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_DT"]}
+{"groupby_columns": ["ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "STATE"]}
+{"groupby_columns": ["CITY", "OCCUPATION", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["ENTITY_TP", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRAN_ID"]}
+{"groupby_columns": ["CMTE_ID", "FILE_NUM", "IMAGE_NUM", "OCCUPATION", "STATE", "TRANSACTION_TP"]}
+{"groupby_columns": ["CITY", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["EMPLOYER", "MEMO_TEXT", "NAME", "OCCUPATION", "STATE", "TRANSACTION_AMT"]}
+{"groupby_columns": ["IMAGE_NUM", "MEMO_TEXT", "NAME", "RPT_TP", "TRANSACTION_AMT", "TRAN_ID"]}
+{"groupby_columns": ["CMTE_ID", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "RPT_TP", "TRANSACTION_AMT"]}
+{"groupby_columns": ["CITY", "FILE_NUM", "IMAGE_NUM", "NAME", "TRANSACTION_AMT", "TRANSACTION_TP"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "ENTITY_TP", "OTHER_ID", "STATE", "TRANSACTION_TP"]}
+{"groupby_columns": ["FILE_NUM", "RPT_TP", "STATE", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID"]}
+{"groupby_columns": ["AMNDT_IND", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "TRANSACTION_DT", "TRAN_ID"]}
+{"groupby_columns": ["CMTE_ID", "FILE_NUM", "OTHER_ID", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "STATE", "ZIP_CODE"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "MEMO_TEXT", "STATE", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["EMPLOYER", "FILE_NUM", "NAME", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "ENTITY_TP", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "FILE_NUM", "NAME", "OTHER_ID", "TRANSACTION_AMT"]}
+{"groupby_columns": ["FILE_NUM", "IMAGE_NUM", "OCCUPATION", "RPT_TP", "TRANSACTION_DT", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "MEMO_TEXT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "NAME", "OCCUPATION", "RPT_TP", "TRAN_ID"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "NAME", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_PGI"]}
+{"groupby_columns": ["EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "TRANSACTION_DT", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "STATE"]}
+{"groupby_columns": ["EMPLOYER", "NAME", "OCCUPATION", "RPT_TP", "TRANSACTION_AMT", "TRAN_ID"]}
+{"groupby_columns": ["EMPLOYER", "OCCUPATION", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "MEMO_TEXT", "NAME", "OCCUPATION", "TRANSACTION_DT", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "FILE_NUM", "IMAGE_NUM", "NAME", "TRANSACTION_DT"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "ENTITY_TP", "NAME", "OCCUPATION", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "NAME", "TRANSACTION_PGI"]}
+{"groupby_columns": ["AMNDT_IND", "NAME", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "FILE_NUM", "NAME", "OTHER_ID", "STATE", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "STATE", "TRANSACTION_DT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "NAME", "STATE", "TRANSACTION_TP"]}
+{"groupby_columns": ["CITY", "ENTITY_TP", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "ENTITY_TP", "NAME", "OTHER_ID", "TRANSACTION_DT"]}
+{"groupby_columns": ["IMAGE_NUM", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["EMPLOYER", "FILE_NUM", "RPT_TP", "TRANSACTION_DT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "MEMO_TEXT", "NAME", "OTHER_ID", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "IMAGE_NUM", "NAME", "RPT_TP"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "OTHER_ID", "RPT_TP", "STATE"]}
+{"groupby_columns": ["CITY", "IMAGE_NUM", "NAME", "OTHER_ID", "TRANSACTION_DT", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "ENTITY_TP", "NAME", "OCCUPATION", "TRANSACTION_PGI"]}
+{"groupby_columns": ["AMNDT_IND", "FILE_NUM", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_TP"]}
+{"groupby_columns": ["EMPLOYER", "IMAGE_NUM", "MEMO_TEXT", "RPT_TP", "TRANSACTION_DT", "TRANSACTION_PGI"]}
+{"groupby_columns": ["FILE_NUM", "MEMO_TEXT", "NAME", "STATE", "TRANSACTION_AMT", "TRANSACTION_TP"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "ENTITY_TP", "OCCUPATION", "RPT_TP", "TRANSACTION_AMT"]}
+{"groupby_columns": ["CMTE_ID", "FILE_NUM", "MEMO_TEXT", "NAME", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "IMAGE_NUM", "MEMO_TEXT", "OTHER_ID", "RPT_TP", "TRAN_ID"]}
+{"groupby_columns": ["IMAGE_NUM", "OTHER_ID", "STATE", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "FILE_NUM", "IMAGE_NUM", "OCCUPATION", "TRANSACTION_DT", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "OTHER_ID", "TRANSACTION_AMT"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "RPT_TP", "TRANSACTION_PGI"]}
+{"groupby_columns": ["AMNDT_IND", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "TRANSACTION_DT", "TRANSACTION_TP"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "RPT_TP", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_TP"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "FILE_NUM", "NAME", "OCCUPATION", "TRAN_ID"]}
+{"groupby_columns": ["ENTITY_TP", "FILE_NUM", "NAME", "OCCUPATION", "TRANSACTION_DT", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "ENTITY_TP", "OCCUPATION", "RPT_TP", "STATE", "TRAN_ID"]}
+{"groupby_columns": ["ENTITY_TP", "FILE_NUM", "OCCUPATION", "TRANSACTION_AMT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "TRANSACTION_DT", "TRANSACTION_PGI"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "MEMO_TEXT", "OCCUPATION", "RPT_TP", "STATE"]}
+{"groupby_columns": ["AMNDT_IND", "IMAGE_NUM", "NAME", "OCCUPATION", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["FILE_NUM", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "FILE_NUM", "MEMO_TEXT", "NAME", "STATE", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "FILE_NUM", "MEMO_TEXT", "STATE", "TRANSACTION_DT", "TRAN_ID"]}
+{"groupby_columns": ["EMPLOYER", "MEMO_TEXT", "NAME", "STATE", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "MEMO_TEXT", "NAME", "TRANSACTION_AMT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["FILE_NUM", "IMAGE_NUM", "NAME", "RPT_TP", "TRANSACTION_DT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "STATE", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "IMAGE_NUM", "MEMO_TEXT", "NAME", "TRANSACTION_AMT", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "FILE_NUM", "IMAGE_NUM", "NAME", "RPT_TP", "TRANSACTION_PGI"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "IMAGE_NUM", "MEMO_TEXT", "RPT_TP", "STATE", "TRANSACTION_AMT"]}
+{"groupby_columns": ["FILE_NUM", "MEMO_TEXT", "RPT_TP", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["ENTITY_TP", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "FILE_NUM", "IMAGE_NUM", "NAME", "STATE", "TRANSACTION_DT", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "FILE_NUM", "MEMO_TEXT", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT"]}
+{"groupby_columns": ["ENTITY_TP", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRAN_ID"]}
+{"groupby_columns": ["CMTE_ID", "FILE_NUM", "MEMO_TEXT", "OTHER_ID", "STATE", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "NAME"]}
+{"groupby_columns": ["FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "TRANSACTION_AMT", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "ENTITY_TP", "IMAGE_NUM", "OCCUPATION", "OTHER_ID", "TRANSACTION_DT", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "FILE_NUM", "OCCUPATION", "TRANSACTION_AMT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "ENTITY_TP", "MEMO_TEXT", "NAME", "TRANSACTION_DT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["NAME", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "ENTITY_TP", "FILE_NUM", "OCCUPATION", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "RPT_TP"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "MEMO_TEXT", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_PGI"]}
+{"groupby_columns": ["CMTE_ID", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_PGI"]}
+{"groupby_columns": ["EMPLOYER", "IMAGE_NUM", "OTHER_ID", "RPT_TP", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "FILE_NUM", "RPT_TP", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["FILE_NUM", "IMAGE_NUM", "NAME", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "MEMO_TEXT", "NAME", "OTHER_ID", "STATE", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["FILE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "ZIP_CODE"]}
+{"groupby_columns": ["FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "NAME", "OCCUPATION", "TRANSACTION_AMT"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "IMAGE_NUM", "MEMO_TEXT", "RPT_TP", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_DT", "TRAN_ID"]}
+{"groupby_columns": ["ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["EMPLOYER", "IMAGE_NUM", "NAME", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "MEMO_TEXT", "RPT_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "FILE_NUM", "NAME", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "MEMO_TEXT", "NAME", "OCCUPATION", "TRANSACTION_TP"]}
+{"groupby_columns": ["EMPLOYER", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "IMAGE_NUM", "OTHER_ID", "STATE", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["MEMO_TEXT", "OTHER_ID", "RPT_TP", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT"]}
+{"groupby_columns": ["ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["CMTE_ID", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["ENTITY_TP", "NAME", "OCCUPATION", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "STATE", "TRANSACTION_PGI"]}
+{"groupby_columns": ["ENTITY_TP", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI"]}
+{"groupby_columns": ["EMPLOYER", "MEMO_TEXT", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "FILE_NUM", "NAME", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "IMAGE_NUM", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["FILE_NUM", "NAME", "RPT_TP", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "IMAGE_NUM", "OCCUPATION", "TRANSACTION_DT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "MEMO_TEXT", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["EMPLOYER", "NAME", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "TRANSACTION_DT"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "FILE_NUM", "NAME", "OTHER_ID", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CMTE_ID", "IMAGE_NUM", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_TP"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "MEMO_TEXT", "OCCUPATION", "STATE", "TRANSACTION_DT", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "MEMO_TEXT", "RPT_TP", "TRANSACTION_DT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "MEMO_TEXT", "NAME", "OCCUPATION", "TRANSACTION_AMT", "TRANSACTION_DT", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "IMAGE_NUM", "MEMO_TEXT", "RPT_TP", "TRANSACTION_AMT", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "FILE_NUM", "OCCUPATION", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "ENTITY_TP", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "STATE", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "MEMO_TEXT", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI"]}
+{"groupby_columns": ["FILE_NUM", "IMAGE_NUM", "NAME", "OTHER_ID", "STATE", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "FILE_NUM", "RPT_TP", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "NAME", "OCCUPATION", "OTHER_ID", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "FILE_NUM", "OCCUPATION", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_PGI"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "RPT_TP", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "ENTITY_TP", "IMAGE_NUM", "TRANSACTION_AMT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "IMAGE_NUM", "MEMO_TEXT", "NAME", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "MEMO_TEXT", "OCCUPATION", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "OTHER_ID", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "FILE_NUM", "MEMO_TEXT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "IMAGE_NUM", "MEMO_TEXT", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "ENTITY_TP", "IMAGE_NUM", "RPT_TP", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "MEMO_TEXT", "OTHER_ID", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "FILE_NUM", "NAME", "OTHER_ID", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "OCCUPATION", "STATE", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "ENTITY_TP", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "OCCUPATION", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "IMAGE_NUM", "MEMO_TEXT", "NAME", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "ENTITY_TP", "IMAGE_NUM", "NAME", "RPT_TP", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "NAME", "RPT_TP", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "IMAGE_NUM", "OCCUPATION", "OTHER_ID", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["CMTE_ID", "ENTITY_TP", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "RPT_TP", "STATE", "TRANSACTION_DT", "TRAN_ID"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "MEMO_TEXT", "NAME", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_DT", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "IMAGE_NUM", "MEMO_TEXT", "NAME", "RPT_TP", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "STATE", "TRANSACTION_PGI"]}
+{"groupby_columns": ["CITY", "ENTITY_TP", "MEMO_TEXT", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "IMAGE_NUM", "NAME", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "TRANSACTION_AMT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "IMAGE_NUM", "MEMO_TEXT", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_TP"]}
+{"groupby_columns": ["ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "STATE", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "IMAGE_NUM", "MEMO_TEXT", "NAME", "STATE", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "FILE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_TP"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_TP"]}
+{"groupby_columns": ["CITY", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "FILE_NUM", "MEMO_TEXT", "NAME", "RPT_TP", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "FILE_NUM", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_DT", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "FILE_NUM", "OCCUPATION", "OTHER_ID", "TRANSACTION_DT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "RPT_TP", "STATE", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OTHER_ID", "TRANSACTION_DT", "TRAN_ID"]}
+{"groupby_columns": ["EMPLOYER", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "RPT_TP", "TRANSACTION_AMT", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRAN_ID"]}
+{"groupby_columns": ["CMTE_ID", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP"]}
+{"groupby_columns": ["CMTE_ID", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "ENTITY_TP", "MEMO_TEXT", "NAME", "RPT_TP", "TRANSACTION_DT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "NAME", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "ENTITY_TP", "MEMO_TEXT", "NAME", "TRANSACTION_AMT", "TRANSACTION_DT", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "FILE_NUM", "MEMO_TEXT", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "RPT_TP", "STATE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "ENTITY_TP", "FILE_NUM", "NAME", "OTHER_ID", "RPT_TP", "TRANSACTION_PGI"]}
+{"groupby_columns": ["EMPLOYER", "MEMO_TEXT", "NAME", "OCCUPATION", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CMTE_ID", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "MEMO_TEXT", "NAME", "OTHER_ID", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "ENTITY_TP", "FILE_NUM", "NAME", "STATE", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "IMAGE_NUM", "NAME", "RPT_TP", "STATE", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "FILE_NUM", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_PGI"]}
+{"groupby_columns": ["ENTITY_TP", "OCCUPATION", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "ENTITY_TP", "MEMO_TEXT", "STATE", "TRANSACTION_AMT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "MEMO_TEXT", "NAME", "RPT_TP", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "IMAGE_NUM", "MEMO_TEXT", "RPT_TP", "TRANSACTION_DT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "ENTITY_TP", "MEMO_TEXT", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["EMPLOYER", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "ENTITY_TP", "NAME", "OCCUPATION", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["CMTE_ID", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "STATE", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "MEMO_TEXT", "NAME", "OTHER_ID", "STATE", "TRANSACTION_DT", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "OTHER_ID", "RPT_TP"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "OTHER_ID", "STATE", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "MEMO_TEXT", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_DT", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "FILE_NUM", "NAME", "OCCUPATION", "RPT_TP", "TRANSACTION_DT", "TRANSACTION_TP"]}
+{"groupby_columns": ["EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "TRANSACTION_AMT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "FILE_NUM", "MEMO_TEXT", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "OTHER_ID", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["ENTITY_TP", "FILE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "FILE_NUM", "OCCUPATION", "STATE", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "TRANSACTION_DT"]}
+{"groupby_columns": ["CITY", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "ENTITY_TP", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_PGI"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "STATE", "TRANSACTION_DT"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "STATE", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "FILE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "OCCUPATION", "OTHER_ID", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "FILE_NUM", "OCCUPATION", "OTHER_ID", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "NAME", "OCCUPATION", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "FILE_NUM", "IMAGE_NUM", "OCCUPATION", "STATE", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRAN_ID"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "ENTITY_TP", "MEMO_TEXT", "NAME", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_PGI"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "OCCUPATION", "OTHER_ID", "RPT_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "OCCUPATION", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "ZIP_CODE"]}
+{"groupby_columns": ["EMPLOYER", "FILE_NUM", "NAME", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "ENTITY_TP", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "RPT_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "FILE_NUM", "MEMO_TEXT", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CMTE_ID", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "STATE", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "RPT_TP", "STATE", "TRANSACTION_DT"]}
+{"groupby_columns": ["ENTITY_TP", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "OTHER_ID", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "FILE_NUM", "MEMO_TEXT", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_PGI"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "OCCUPATION", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "OTHER_ID", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "ENTITY_TP", "NAME", "OTHER_ID", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "FILE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_PGI"]}
+{"groupby_columns": ["CITY", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "STATE", "TRANSACTION_DT", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "TRANSACTION_AMT", "TRANSACTION_DT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "ENTITY_TP", "MEMO_TEXT", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CMTE_ID", "FILE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "MEMO_TEXT", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "FILE_NUM", "MEMO_TEXT", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP"]}
+{"groupby_columns": ["CMTE_ID", "IMAGE_NUM", "MEMO_TEXT", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "FILE_NUM", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "STATE", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OTHER_ID", "TRANSACTION_DT", "TRANSACTION_PGI"]}
+{"groupby_columns": ["IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["CMTE_ID", "ENTITY_TP", "FILE_NUM", "OCCUPATION", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "ZIP_CODE"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "RPT_TP", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "RPT_TP", "STATE", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "IMAGE_NUM", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "FILE_NUM", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "RPT_TP", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "TRANSACTION_AMT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "FILE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "MEMO_TEXT", "OTHER_ID", "RPT_TP", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "ENTITY_TP", "NAME", "OCCUPATION", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "ENTITY_TP", "MEMO_TEXT", "NAME", "RPT_TP", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "ENTITY_TP", "OCCUPATION", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "TRANSACTION_AMT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "IMAGE_NUM", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_DT"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "FILE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "NAME", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["CMTE_ID", "IMAGE_NUM", "MEMO_TEXT", "NAME", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "RPT_TP", "TRANSACTION_PGI"]}
+{"groupby_columns": ["EMPLOYER", "FILE_NUM", "NAME", "OCCUPATION", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "NAME", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI"]}
+{"groupby_columns": ["CITY", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "IMAGE_NUM", "NAME", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_DT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "OCCUPATION", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "ENTITY_TP", "FILE_NUM", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "FILE_NUM", "NAME", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "ENTITY_TP", "MEMO_TEXT", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "STATE", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "IMAGE_NUM", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP"]}
+{"groupby_columns": ["CMTE_ID", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "NAME", "OCCUPATION", "STATE", "TRANSACTION_DT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "MEMO_TEXT", "NAME", "RPT_TP", "STATE", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "FILE_NUM", "MEMO_TEXT", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "TRANSACTION_PGI"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "OCCUPATION", "OTHER_ID", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_DT"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "RPT_TP", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "ENTITY_TP", "FILE_NUM", "OCCUPATION", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "RPT_TP", "STATE", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "MEMO_TEXT", "OCCUPATION", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "IMAGE_NUM", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "OCCUPATION", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "IMAGE_NUM", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OTHER_ID", "RPT_TP", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "STATE", "TRANSACTION_AMT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "FILE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "OCCUPATION", "TRANSACTION_AMT", "TRANSACTION_DT", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OTHER_ID", "STATE", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "RPT_TP", "STATE", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "STATE", "TRANSACTION_AMT", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "ENTITY_TP", "FILE_NUM", "NAME", "RPT_TP", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["EMPLOYER", "IMAGE_NUM", "MEMO_TEXT", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "FILE_NUM", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "STATE", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "MEMO_TEXT", "NAME", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "MEMO_TEXT", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "OTHER_ID", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "OCCUPATION", "OTHER_ID", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["EMPLOYER", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "FILE_NUM", "NAME", "OCCUPATION", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "FILE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "NAME", "OTHER_ID", "STATE", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "ENTITY_TP", "FILE_NUM", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "NAME", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_DT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "NAME", "OTHER_ID", "TRANSACTION_DT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "ENTITY_TP", "NAME", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "FILE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "OTHER_ID", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "FILE_NUM", "IMAGE_NUM", "NAME", "RPT_TP", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "OTHER_ID", "RPT_TP", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "MEMO_TEXT", "NAME", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["EMPLOYER", "FILE_NUM", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "ENTITY_TP", "IMAGE_NUM", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "TRANSACTION_AMT", "ZIP_CODE"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "ENTITY_TP", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CMTE_ID", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "RPT_TP", "STATE", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "ENTITY_TP", "FILE_NUM", "NAME", "OCCUPATION", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "OCCUPATION", "RPT_TP", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_DT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "TRANSACTION_DT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "ENTITY_TP", "IMAGE_NUM", "OCCUPATION", "OTHER_ID", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "ENTITY_TP", "MEMO_TEXT", "OTHER_ID", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_DT"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "TRANSACTION_DT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "MEMO_TEXT", "NAME", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "ENTITY_TP", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "FILE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "FILE_NUM", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "OTHER_ID", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "FILE_NUM", "IMAGE_NUM", "NAME", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "STATE", "TRANSACTION_AMT", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "FILE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "STATE", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "ENTITY_TP", "MEMO_TEXT", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "NAME", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "NAME", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "ENTITY_TP", "FILE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "RPT_TP", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "ZIP_CODE"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "FILE_NUM", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "ENTITY_TP", "MEMO_TEXT", "NAME", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT"]}
+{"groupby_columns": ["EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "NAME", "OCCUPATION", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "OCCUPATION", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OTHER_ID", "RPT_TP", "STATE", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OTHER_ID", "RPT_TP", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "TRANSACTION_DT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "FILE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "NAME", "OCCUPATION", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "ENTITY_TP", "MEMO_TEXT", "NAME", "OCCUPATION", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "FILE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "NAME", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "STATE", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "MEMO_TEXT", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "ENTITY_TP", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "ENTITY_TP", "FILE_NUM", "OCCUPATION", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "FILE_NUM", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "IMAGE_NUM", "NAME", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "STATE", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "NAME", "RPT_TP", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "ENTITY_TP", "MEMO_TEXT", "NAME", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "OCCUPATION", "STATE", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_PGI"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "MEMO_TEXT", "NAME", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "ENTITY_TP", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "OCCUPATION", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "ENTITY_TP", "IMAGE_NUM", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "ENTITY_TP", "IMAGE_NUM", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "STATE", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "FILE_NUM", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "TRANSACTION_DT", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "OCCUPATION", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_TP"]}
+{"groupby_columns": ["CMTE_ID", "ENTITY_TP", "FILE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "STATE", "TRANSACTION_DT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRAN_ID"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "NAME", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_DT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "ENTITY_TP", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "NAME", "RPT_TP", "STATE", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "MEMO_TEXT", "NAME", "OCCUPATION", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "FILE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "NAME", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "NAME", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "TRANSACTION_DT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "ENTITY_TP", "IMAGE_NUM", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "ENTITY_TP", "MEMO_TEXT", "NAME", "OCCUPATION", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "IMAGE_NUM", "NAME", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "MEMO_TEXT", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "TRANSACTION_DT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "STATE", "TRANSACTION_DT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_TP"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "RPT_TP", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "ENTITY_TP", "FILE_NUM", "NAME", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "FILE_NUM", "IMAGE_NUM", "OCCUPATION", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "STATE", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "FILE_NUM", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "ENTITY_TP", "IMAGE_NUM", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "OCCUPATION", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "ENTITY_TP", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "STATE", "TRANSACTION_AMT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "ENTITY_TP", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "OTHER_ID", "RPT_TP", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "STATE", "TRANSACTION_AMT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "NAME", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "OCCUPATION", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "OCCUPATION", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "ENTITY_TP", "FILE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP"]}
+{"groupby_columns": ["CITY", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "FILE_NUM", "MEMO_TEXT", "OCCUPATION", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_DT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "NAME", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "NAME", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "IMAGE_NUM", "NAME", "OCCUPATION", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "STATE", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "FILE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "MEMO_TEXT", "OCCUPATION", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "NAME", "OCCUPATION", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_TP", "TRAN_ID"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "EMPLOYER", "ENTITY_TP", "FILE_NUM", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "RPT_TP", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["AMNDT_IND", "CITY", "CMTE_ID", "EMPLOYER", "ENTITY_TP", "IMAGE_NUM", "MEMO_TEXT", "NAME", "OCCUPATION", "OTHER_ID", "STATE", "TRANSACTION_AMT", "TRANSACTION_DT", "TRANSACTION_PGI", "TRANSACTION_TP", "TRAN_ID", "ZIP_CODE"]}
+{"groupby_columns": ["STATE", "ZIP_CODE", "MEMO_TEXT", "ENTITY_TP", "EMPLOYER", "CITY", "TRANSACTION_TP", "OTHER_ID", "IMAGE_NUM", "TRANSACTION_AMT", "AMNDT_IND", "RPT_TP", "NAME", "TRANSACTION_DT", "CMTE_ID", "FILE_NUM", "TRANSACTION_PGI", "TRAN_ID"]}
+{"groupby_columns": ["STATE", "ZIP_CODE", "MEMO_TEXT", "ENTITY_TP", "EMPLOYER", "CITY", "TRANSACTION_TP", "OTHER_ID", "IMAGE_NUM", "TRANSACTION_AMT", "AMNDT_IND", "RPT_TP", "NAME", "TRANSACTION_DT", "CMTE_ID", "FILE_NUM", "TRANSACTION_PGI", "OCCUPATION"]}
+{"groupby_columns": ["STATE", "ZIP_CODE", "MEMO_TEXT", "ENTITY_TP", "EMPLOYER", "CITY", "TRANSACTION_TP", "OTHER_ID", "IMAGE_NUM", "TRANSACTION_AMT", "AMNDT_IND", "RPT_TP", "NAME", "TRANSACTION_DT", "CMTE_ID", "FILE_NUM", "TRAN_ID", "OCCUPATION"]}
+{"groupby_columns": ["STATE", "ZIP_CODE", "MEMO_TEXT", "ENTITY_TP", "EMPLOYER", "CITY", "TRANSACTION_TP", "OTHER_ID", "IMAGE_NUM", "TRANSACTION_AMT", "AMNDT_IND", "RPT_TP", "NAME", "TRANSACTION_DT", "CMTE_ID", "TRANSACTION_PGI", "TRAN_ID", "OCCUPATION"]}
+{"groupby_columns": ["STATE", "ZIP_CODE", "MEMO_TEXT", "ENTITY_TP", "EMPLOYER", "CITY", "TRANSACTION_TP", "OTHER_ID", "IMAGE_NUM", "TRANSACTION_AMT", "AMNDT_IND", "RPT_TP", "NAME", "TRANSACTION_DT", "FILE_NUM", "TRANSACTION_PGI", "TRAN_ID", "OCCUPATION"]}
+{"groupby_columns": ["STATE", "ZIP_CODE", "MEMO_TEXT", "ENTITY_TP", "EMPLOYER", "CITY", "TRANSACTION_TP", "OTHER_ID", "IMAGE_NUM", "TRANSACTION_AMT", "AMNDT_IND", "RPT_TP", "NAME", "CMTE_ID", "FILE_NUM", "TRANSACTION_PGI", "TRAN_ID", "OCCUPATION"]}
+{"groupby_columns": ["STATE", "ZIP_CODE", "MEMO_TEXT", "ENTITY_TP", "EMPLOYER", "CITY", "TRANSACTION_TP", "OTHER_ID", "IMAGE_NUM", "TRANSACTION_AMT", "AMNDT_IND", "RPT_TP", "TRANSACTION_DT", "CMTE_ID", "FILE_NUM", "TRANSACTION_PGI", "TRAN_ID", "OCCUPATION"]}
+{"groupby_columns": ["STATE", "ZIP_CODE", "MEMO_TEXT", "ENTITY_TP", "EMPLOYER", "CITY", "TRANSACTION_TP", "OTHER_ID", "IMAGE_NUM", "TRANSACTION_AMT", "AMNDT_IND", "NAME", "TRANSACTION_DT", "CMTE_ID", "FILE_NUM", "TRANSACTION_PGI", "TRAN_ID", "OCCUPATION"]}
+{"groupby_columns": ["STATE", "ZIP_CODE", "MEMO_TEXT", "ENTITY_TP", "EMPLOYER", "CITY", "TRANSACTION_TP", "OTHER_ID", "IMAGE_NUM", "TRANSACTION_AMT", "RPT_TP", "NAME", "TRANSACTION_DT", "CMTE_ID", "FILE_NUM", "TRANSACTION_PGI", "TRAN_ID", "OCCUPATION"]}
+{"groupby_columns": ["STATE", "ZIP_CODE", "MEMO_TEXT", "ENTITY_TP", "EMPLOYER", "CITY", "TRANSACTION_TP", "OTHER_ID", "IMAGE_NUM", "AMNDT_IND", "RPT_TP", "NAME", "TRANSACTION_DT", "CMTE_ID", "FILE_NUM", "TRANSACTION_PGI", "TRAN_ID", "OCCUPATION"]}
+{"groupby_columns": ["STATE", "ZIP_CODE", "MEMO_TEXT", "ENTITY_TP", "EMPLOYER", "CITY", "TRANSACTION_TP", "OTHER_ID", "TRANSACTION_AMT", "AMNDT_IND", "RPT_TP", "NAME", "TRANSACTION_DT", "CMTE_ID", "FILE_NUM", "TRANSACTION_PGI", "TRAN_ID", "OCCUPATION"]}
+{"groupby_columns": ["STATE", "ZIP_CODE", "MEMO_TEXT", "ENTITY_TP", "EMPLOYER", "CITY", "TRANSACTION_TP", "IMAGE_NUM", "TRANSACTION_AMT", "AMNDT_IND", "RPT_TP", "NAME", "TRANSACTION_DT", "CMTE_ID", "FILE_NUM", "TRANSACTION_PGI", "TRAN_ID", "OCCUPATION"]}
+{"groupby_columns": ["STATE", "ZIP_CODE", "MEMO_TEXT", "ENTITY_TP", "EMPLOYER", "CITY", "OTHER_ID", "IMAGE_NUM", "TRANSACTION_AMT", "AMNDT_IND", "RPT_TP", "NAME", "TRANSACTION_DT", "CMTE_ID", "FILE_NUM", "TRANSACTION_PGI", "TRAN_ID", "OCCUPATION"]}
+{"groupby_columns": ["STATE", "ZIP_CODE", "MEMO_TEXT", "ENTITY_TP", "EMPLOYER", "TRANSACTION_TP", "OTHER_ID", "IMAGE_NUM", "TRANSACTION_AMT", "AMNDT_IND", "RPT_TP", "NAME", "TRANSACTION_DT", "CMTE_ID", "FILE_NUM", "TRANSACTION_PGI", "TRAN_ID", "OCCUPATION"]}
+{"groupby_columns": ["STATE", "ZIP_CODE", "MEMO_TEXT", "ENTITY_TP", "CITY", "TRANSACTION_TP", "OTHER_ID", "IMAGE_NUM", "TRANSACTION_AMT", "AMNDT_IND", "RPT_TP", "NAME", "TRANSACTION_DT", "CMTE_ID", "FILE_NUM", "TRANSACTION_PGI", "TRAN_ID", "OCCUPATION"]}
+{"groupby_columns": ["STATE", "ZIP_CODE", "MEMO_TEXT", "EMPLOYER", "CITY", "TRANSACTION_TP", "OTHER_ID", "IMAGE_NUM", "TRANSACTION_AMT", "AMNDT_IND", "RPT_TP", "NAME", "TRANSACTION_DT", "CMTE_ID", "FILE_NUM", "TRANSACTION_PGI", "TRAN_ID", "OCCUPATION"]}
+{"groupby_columns": ["STATE", "ZIP_CODE", "ENTITY_TP", "EMPLOYER", "CITY", "TRANSACTION_TP", "OTHER_ID", "IMAGE_NUM", "TRANSACTION_AMT", "AMNDT_IND", "RPT_TP", "NAME", "TRANSACTION_DT", "CMTE_ID", "FILE_NUM", "TRANSACTION_PGI", "TRAN_ID", "OCCUPATION"]}
+{"groupby_columns": ["STATE", "MEMO_TEXT", "ENTITY_TP", "EMPLOYER", "CITY", "TRANSACTION_TP", "OTHER_ID", "IMAGE_NUM", "TRANSACTION_AMT", "AMNDT_IND", "RPT_TP", "NAME", "TRANSACTION_DT", "CMTE_ID", "FILE_NUM", "TRANSACTION_PGI", "TRAN_ID", "OCCUPATION"]}
+{"groupby_columns": ["ZIP_CODE", "MEMO_TEXT", "ENTITY_TP", "EMPLOYER", "CITY", "TRANSACTION_TP", "OTHER_ID", "IMAGE_NUM", "TRANSACTION_AMT", "AMNDT_IND", "RPT_TP", "NAME", "TRANSACTION_DT", "CMTE_ID", "FILE_NUM", "TRANSACTION_PGI", "TRAN_ID", "OCCUPATION"]}
+{"groupby_columns": ["STATE", "ZIP_CODE", "MEMO_TEXT", "ENTITY_TP", "EMPLOYER", "CITY", "TRANSACTION_TP", "OTHER_ID", "IMAGE_NUM", "TRANSACTION_AMT", "AMNDT_IND", "RPT_TP", "NAME", "TRANSACTION_DT", "CMTE_ID", "FILE_NUM", "TRANSACTION_PGI", "TRAN_ID", "OCCUPATION"]}

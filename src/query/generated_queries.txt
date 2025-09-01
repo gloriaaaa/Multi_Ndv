@@ -1,0 +1,1 @@
+[{'groupby_columns': ['A'], 'filter_condition': "lambda df: df['A'] > 6"}, {'groupby_columns': ['B', 'C'], 'filter_condition': "lambda df: df['C'] > 15"}, {'groupby_columns': ['A'], 'filter_condition': "lambda df: df['A'] > 4"}, {'groupby_columns': ['B'], 'filter_condition': "lambda df: df['B'] > 6"}, {'groupby_columns': ['C', 'A'], 'filter_condition': "lambda df: df['C'] > 36"}]

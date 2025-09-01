@@ -1,0 +1,1023 @@
+{"groupby_columns": ["DepDelay"]},1195
+{"groupby_columns": ["Month"]},12
+{"groupby_columns": ["DayofMonth"]},31
+{"groupby_columns": ["DayOfWeek"]},7
+{"groupby_columns": ["CRSDepTime"]},1391
+{"groupby_columns": ["CRSArrTime"]},1442
+{"groupby_columns": ["UniqueCarrier"]},30
+{"groupby_columns": ["Origin"]},369
+{"groupby_columns": ["Dest"]},368
+{"groupby_columns": ["Distance"]},1786
+{"groupby_columns": ["DepDelay", "Month"]},7372
+{"groupby_columns": ["DepDelay", "DayofMonth"]},15438
+{"groupby_columns": ["DepDelay", "DayOfWeek"]},4972
+{"groupby_columns": ["DepDelay", "CRSDepTime"]},192310
+{"groupby_columns": ["DepDelay", "CRSArrTime"]},235190
+{"groupby_columns": ["DepDelay", "UniqueCarrier"]},12629
+{"groupby_columns": ["DepDelay", "Origin"]},64808
+{"groupby_columns": ["DepDelay", "Dest"]},63220
+{"groupby_columns": ["DepDelay", "Distance"]},244974
+{"groupby_columns": ["Month", "DayofMonth"]},366
+{"groupby_columns": ["Month", "DayOfWeek"]},84
+{"groupby_columns": ["Month", "CRSDepTime"]},15629
+{"groupby_columns": ["Month", "CRSArrTime"]},17008
+{"groupby_columns": ["Month", "UniqueCarrier"]},353
+{"groupby_columns": ["Month", "Origin"]},4239
+{"groupby_columns": ["Month", "Dest"]},4225
+{"groupby_columns": ["Month", "Distance"]},20198
+{"groupby_columns": ["DayofMonth", "DayOfWeek"]},217
+{"groupby_columns": ["DayofMonth", "CRSDepTime"]},39752
+{"groupby_columns": ["DayofMonth", "CRSArrTime"]},43419
+{"groupby_columns": ["DayofMonth", "UniqueCarrier"]},930
+{"groupby_columns": ["DayofMonth", "Origin"]},10896
+{"groupby_columns": ["DayofMonth", "Dest"]},10887
+{"groupby_columns": ["DayofMonth", "Distance"]},52382
+{"groupby_columns": ["DayOfWeek", "CRSDepTime"]},9392
+{"groupby_columns": ["DayOfWeek", "CRSArrTime"]},10067
+{"groupby_columns": ["DayOfWeek", "UniqueCarrier"]},210
+{"groupby_columns": ["DayOfWeek", "Origin"]},2531
+{"groupby_columns": ["DayOfWeek", "Dest"]},2519
+{"groupby_columns": ["DayOfWeek", "Distance"]},12134
+{"groupby_columns": ["CRSDepTime", "CRSArrTime"]},295728
+{"groupby_columns": ["CRSDepTime", "UniqueCarrier"]},26852
+{"groupby_columns": ["CRSDepTime", "Origin"]},142680
+{"groupby_columns": ["CRSDepTime", "Dest"]},149057
+{"groupby_columns": ["CRSDepTime", "Distance"]},507725
+{"groupby_columns": ["CRSArrTime", "UniqueCarrier"]},31968
+{"groupby_columns": ["CRSArrTime", "Origin"]},176680
+{"groupby_columns": ["CRSArrTime", "Dest"]},185457
+{"groupby_columns": ["CRSArrTime", "Distance"]},744033
+{"groupby_columns": ["UniqueCarrier", "Origin"]},3253
+{"groupby_columns": ["UniqueCarrier", "Dest"]},3252
+{"groupby_columns": ["UniqueCarrier", "Distance"]},10095
+{"groupby_columns": ["Origin", "Dest"]},7792
+{"groupby_columns": ["Origin", "Distance"]},8935
+{"groupby_columns": ["Dest", "Distance"]},8945
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth"]},103401
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek"]},33223
+{"groupby_columns": ["DepDelay", "Month", "CRSDepTime"]},909311
+{"groupby_columns": ["DepDelay", "Month", "CRSArrTime"]},1147136
+{"groupby_columns": ["DepDelay", "Month", "UniqueCarrier"]},81884
+{"groupby_columns": ["DepDelay", "Month", "Origin"]},332008
+{"groupby_columns": ["DepDelay", "Month", "Dest"]},340789
+{"groupby_columns": ["DepDelay", "Month", "Distance"]},1154384
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek"]},69812
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSDepTime"]},1532796
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSArrTime"]},1950899
+{"groupby_columns": ["DepDelay", "DayofMonth", "UniqueCarrier"]},165240
+{"groupby_columns": ["DepDelay", "DayofMonth", "Origin"]},593400
+{"groupby_columns": ["DepDelay", "DayofMonth", "Dest"]},611713
+{"groupby_columns": ["DepDelay", "DayofMonth", "Distance"]},1934679
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSDepTime"]},667078
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSArrTime"]},836931
+{"groupby_columns": ["DepDelay", "DayOfWeek", "UniqueCarrier"]},55514
+{"groupby_columns": ["DepDelay", "DayOfWeek", "Origin"]},238132
+{"groupby_columns": ["DepDelay", "DayOfWeek", "Dest"]},242387
+{"groupby_columns": ["DepDelay", "DayOfWeek", "Distance"]},849738
+{"groupby_columns": ["DepDelay", "CRSDepTime", "CRSArrTime"]},3512197
+{"groupby_columns": ["DepDelay", "CRSDepTime", "UniqueCarrier"]},1057942
+{"groupby_columns": ["DepDelay", "CRSDepTime", "Origin"]},2219061
+{"groupby_columns": ["DepDelay", "CRSDepTime", "Dest"]},2364260
+{"groupby_columns": ["DepDelay", "CRSDepTime", "Distance"]},4672405
+{"groupby_columns": ["DepDelay", "CRSArrTime", "UniqueCarrier"]},1348335
+{"groupby_columns": ["DepDelay", "CRSArrTime", "Origin"]},2946492
+{"groupby_columns": ["DepDelay", "CRSArrTime", "Dest"]},3017936
+{"groupby_columns": ["DepDelay", "CRSArrTime", "Distance"]},5880218
+{"groupby_columns": ["DepDelay", "UniqueCarrier", "Origin"]},285536
+{"groupby_columns": ["DepDelay", "UniqueCarrier", "Dest"]},293814
+{"groupby_columns": ["DepDelay", "UniqueCarrier", "Distance"]},655396
+{"groupby_columns": ["DepDelay", "Origin", "Dest"]},582924
+{"groupby_columns": ["DepDelay", "Origin", "Distance"]},624034
+{"groupby_columns": ["DepDelay", "Dest", "Distance"]},624705
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek"]},2562
+{"groupby_columns": ["Month", "DayofMonth", "CRSDepTime"]},407827
+{"groupby_columns": ["Month", "DayofMonth", "CRSArrTime"]},454981
+{"groupby_columns": ["Month", "DayofMonth", "UniqueCarrier"]},10743
+{"groupby_columns": ["Month", "DayofMonth", "Origin"]},109488
+{"groupby_columns": ["Month", "DayofMonth", "Dest"]},109508
+{"groupby_columns": ["Month", "DayofMonth", "Distance"]},518312
+{"groupby_columns": ["Month", "DayOfWeek", "CRSDepTime"]},102107
+{"groupby_columns": ["Month", "DayOfWeek", "CRSArrTime"]},112513
+{"groupby_columns": ["Month", "DayOfWeek", "UniqueCarrier"]},2471
+{"groupby_columns": ["Month", "DayOfWeek", "Origin"]},27891
+{"groupby_columns": ["Month", "DayOfWeek", "Dest"]},27844
+{"groupby_columns": ["Month", "DayOfWeek", "Distance"]},133446
+{"groupby_columns": ["Month", "CRSDepTime", "CRSArrTime"]},1529287
+{"groupby_columns": ["Month", "CRSDepTime", "UniqueCarrier"]},251844
+{"groupby_columns": ["Month", "CRSDepTime", "Origin"]},831710
+{"groupby_columns": ["Month", "CRSDepTime", "Dest"]},895943
+{"groupby_columns": ["Month", "CRSDepTime", "Distance"]},2431583
+{"groupby_columns": ["Month", "CRSArrTime", "UniqueCarrier"]},315422
+{"groupby_columns": ["Month", "CRSArrTime", "Origin"]},1161522
+{"groupby_columns": ["Month", "CRSArrTime", "Dest"]},1191140
+{"groupby_columns": ["Month", "CRSArrTime", "Distance"]},3353414
+{"groupby_columns": ["Month", "UniqueCarrier", "Origin"]},35664
+{"groupby_columns": ["Month", "UniqueCarrier", "Dest"]},35664
+{"groupby_columns": ["Month", "UniqueCarrier", "Distance"]},100896
+{"groupby_columns": ["Month", "Origin", "Dest"]},81860
+{"groupby_columns": ["Month", "Origin", "Distance"]},93947
+{"groupby_columns": ["Month", "Dest", "Distance"]},93997
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSDepTime"]},250522
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSArrTime"]},278059
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "UniqueCarrier"]},6443
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "Origin"]},68257
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "Dest"]},68232
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "Distance"]},325161
+{"groupby_columns": ["DayofMonth", "CRSDepTime", "CRSArrTime"]},3248183
+{"groupby_columns": ["DayofMonth", "CRSDepTime", "UniqueCarrier"]},605926
+{"groupby_columns": ["DayofMonth", "CRSDepTime", "Origin"]},1802570
+{"groupby_columns": ["DayofMonth", "CRSDepTime", "Dest"]},1935771
+{"groupby_columns": ["DayofMonth", "CRSDepTime", "Distance"]},4984287
+{"groupby_columns": ["DayofMonth", "CRSArrTime", "UniqueCarrier"]},770653
+{"groupby_columns": ["DayofMonth", "CRSArrTime", "Origin"]},2580563
+{"groupby_columns": ["DayofMonth", "CRSArrTime", "Dest"]},2630875
+{"groupby_columns": ["DayofMonth", "CRSArrTime", "Distance"]},6695053
+{"groupby_columns": ["DayofMonth", "UniqueCarrier", "Origin"]},91952
+{"groupby_columns": ["DayofMonth", "UniqueCarrier", "Dest"]},91831
+{"groupby_columns": ["DayofMonth", "UniqueCarrier", "Distance"]},262367
+{"groupby_columns": ["DayofMonth", "Origin", "Dest"]},205275
+{"groupby_columns": ["DayofMonth", "Origin", "Distance"]},235126
+{"groupby_columns": ["DayofMonth", "Dest", "Distance"]},235200
+{"groupby_columns": ["DayOfWeek", "CRSDepTime", "CRSArrTime"]},1398188
+{"groupby_columns": ["DayOfWeek", "CRSDepTime", "UniqueCarrier"]},169019
+{"groupby_columns": ["DayOfWeek", "CRSDepTime", "Origin"]},697517
+{"groupby_columns": ["DayOfWeek", "CRSDepTime", "Dest"]},737572
+{"groupby_columns": ["DayOfWeek", "CRSDepTime", "Distance"]},2234150
+{"groupby_columns": ["DayOfWeek", "CRSArrTime", "UniqueCarrier"]},206282
+{"groupby_columns": ["DayOfWeek", "CRSArrTime", "Origin"]},926174
+{"groupby_columns": ["DayOfWeek", "CRSArrTime", "Dest"]},961856
+{"groupby_columns": ["DayOfWeek", "CRSArrTime", "Distance"]},3343544
+{"groupby_columns": ["DayOfWeek", "UniqueCarrier", "Origin"]},22046
+{"groupby_columns": ["DayOfWeek", "UniqueCarrier", "Dest"]},22021
+{"groupby_columns": ["DayOfWeek", "UniqueCarrier", "Distance"]},65390
+{"groupby_columns": ["DayOfWeek", "Origin", "Dest"]},50577
+{"groupby_columns": ["DayOfWeek", "Origin", "Distance"]},58153
+{"groupby_columns": ["DayOfWeek", "Dest", "Distance"]},58195
+{"groupby_columns": ["CRSDepTime", "CRSArrTime", "UniqueCarrier"]},1070761
+{"groupby_columns": ["CRSDepTime", "CRSArrTime", "Origin"]},1555204
+{"groupby_columns": ["CRSDepTime", "CRSArrTime", "Dest"]},1597428
+{"groupby_columns": ["CRSDepTime", "CRSArrTime", "Distance"]},2020413
+{"groupby_columns": ["CRSDepTime", "UniqueCarrier", "Origin"]},436777
+{"groupby_columns": ["CRSDepTime", "UniqueCarrier", "Dest"]},455299
+{"groupby_columns": ["CRSDepTime", "UniqueCarrier", "Distance"]},898668
+{"groupby_columns": ["CRSDepTime", "Origin", "Dest"]},821196
+{"groupby_columns": ["CRSDepTime", "Origin", "Distance"]},855115
+{"groupby_columns": ["CRSDepTime", "Dest", "Distance"]},855623
+{"groupby_columns": ["CRSArrTime", "UniqueCarrier", "Origin"]},634150
+{"groupby_columns": ["CRSArrTime", "UniqueCarrier", "Dest"]},660738
+{"groupby_columns": ["CRSArrTime", "UniqueCarrier", "Distance"]},1313087
+{"groupby_columns": ["CRSArrTime", "Origin", "Dest"]},1220419
+{"groupby_columns": ["CRSArrTime", "Origin", "Distance"]},1266675
+{"groupby_columns": ["CRSArrTime", "Dest", "Distance"]},1267285
+{"groupby_columns": ["UniqueCarrier", "Origin", "Dest"]},22386
+{"groupby_columns": ["UniqueCarrier", "Origin", "Distance"]},24329
+{"groupby_columns": ["UniqueCarrier", "Dest", "Distance"]},24327
+{"groupby_columns": ["Origin", "Dest", "Distance"]},9237
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek"]},415553
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSDepTime"]},4396826
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSArrTime"]},5790901
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "UniqueCarrier"]},816517
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "Origin"]},2187020
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "Dest"]},2229576
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "Distance"]},5467777
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSDepTime"]},2465673
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSArrTime"]},3197594
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "UniqueCarrier"]},323317
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "Origin"]},1034191
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "Dest"]},1066224
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "Distance"]},3098822
+{"groupby_columns": ["DepDelay", "Month", "CRSDepTime", "CRSArrTime"]},6811452
+{"groupby_columns": ["DepDelay", "Month", "CRSDepTime", "UniqueCarrier"]},3185957
+{"groupby_columns": ["DepDelay", "Month", "CRSDepTime", "Origin"]},5279664
+{"groupby_columns": ["DepDelay", "Month", "CRSDepTime", "Dest"]},5418678
+{"groupby_columns": ["DepDelay", "Month", "CRSDepTime", "Distance"]},7886661
+{"groupby_columns": ["DepDelay", "Month", "CRSArrTime", "UniqueCarrier"]},4061938
+{"groupby_columns": ["DepDelay", "Month", "CRSArrTime", "Origin"]},6613212
+{"groupby_columns": ["DepDelay", "Month", "CRSArrTime", "Dest"]},6546352
+{"groupby_columns": ["DepDelay", "Month", "CRSArrTime", "Distance"]},8515817
+{"groupby_columns": ["DepDelay", "Month", "UniqueCarrier", "Origin"]},1132992
+{"groupby_columns": ["DepDelay", "Month", "UniqueCarrier", "Dest"]},1195155
+{"groupby_columns": ["DepDelay", "Month", "UniqueCarrier", "Distance"]},2373239
+{"groupby_columns": ["DepDelay", "Month", "Origin", "Dest"]},2269709
+{"groupby_columns": ["DepDelay", "Month", "Origin", "Distance"]},2372326
+{"groupby_columns": ["DepDelay", "Month", "Dest", "Distance"]},2373744
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSDepTime"]},3654225
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSArrTime"]},4819248
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "UniqueCarrier"]},598858
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "Origin"]},1705621
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "Dest"]},1746078
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "Distance"]},4575528
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSDepTime", "CRSArrTime"]},8152662
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSDepTime", "UniqueCarrier"]},4469491
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSDepTime", "Origin"]},6810971
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSDepTime", "Dest"]},6879399
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSDepTime", "Distance"]},8994485
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSArrTime", "UniqueCarrier"]},5662346
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSArrTime", "Origin"]},8105322
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSArrTime", "Dest"]},8007243
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSArrTime", "Distance"]},9446475
+{"groupby_columns": ["DepDelay", "DayofMonth", "UniqueCarrier", "Origin"]},1807822
+{"groupby_columns": ["DepDelay", "DayofMonth", "UniqueCarrier", "Dest"]},1893948
+{"groupby_columns": ["DepDelay", "DayofMonth", "UniqueCarrier", "Distance"]},3587414
+{"groupby_columns": ["DepDelay", "DayofMonth", "Origin", "Dest"]},3506096
+{"groupby_columns": ["DepDelay", "DayofMonth", "Origin", "Distance"]},3625610
+{"groupby_columns": ["DepDelay", "DayofMonth", "Dest", "Distance"]},3626652
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSDepTime", "CRSArrTime"]},6281873
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSDepTime", "UniqueCarrier"]},2614420
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSDepTime", "Origin"]},4593704
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSDepTime", "Dest"]},4756463
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSDepTime", "Distance"]},7514962
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSArrTime", "UniqueCarrier"]},3333275
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSArrTime", "Origin"]},5939094
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSArrTime", "Dest"]},5895951
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSArrTime", "Distance"]},8460563
+{"groupby_columns": ["DepDelay", "DayOfWeek", "UniqueCarrier", "Origin"]},863886
+{"groupby_columns": ["DepDelay", "DayOfWeek", "UniqueCarrier", "Dest"]},910560
+{"groupby_columns": ["DepDelay", "DayOfWeek", "UniqueCarrier", "Distance"]},1858411
+{"groupby_columns": ["DepDelay", "DayOfWeek", "Origin", "Dest"]},1743812
+{"groupby_columns": ["DepDelay", "DayOfWeek", "Origin", "Distance"]},1833316
+{"groupby_columns": ["DepDelay", "DayOfWeek", "Dest", "Distance"]},1834868
+{"groupby_columns": ["DepDelay", "CRSDepTime", "CRSArrTime", "UniqueCarrier"]},5900417
+{"groupby_columns": ["DepDelay", "CRSDepTime", "CRSArrTime", "Origin"]},6959428
+{"groupby_columns": ["DepDelay", "CRSDepTime", "CRSArrTime", "Dest"]},6963955
+{"groupby_columns": ["DepDelay", "CRSDepTime", "CRSArrTime", "Distance"]},7410765
+{"groupby_columns": ["DepDelay", "CRSDepTime", "UniqueCarrier", "Origin"]},3741552
+{"groupby_columns": ["DepDelay", "CRSDepTime", "UniqueCarrier", "Dest"]},3950838
+{"groupby_columns": ["DepDelay", "CRSDepTime", "UniqueCarrier", "Distance"]},5635297
+{"groupby_columns": ["DepDelay", "CRSDepTime", "Origin", "Dest"]},5583798
+{"groupby_columns": ["DepDelay", "CRSDepTime", "Origin", "Distance"]},5632425
+{"groupby_columns": ["DepDelay", "CRSDepTime", "Dest", "Distance"]},5633834
+{"groupby_columns": ["DepDelay", "CRSArrTime", "UniqueCarrier", "Origin"]},4765996
+{"groupby_columns": ["DepDelay", "CRSArrTime", "UniqueCarrier", "Dest"]},4794601
+{"groupby_columns": ["DepDelay", "CRSArrTime", "UniqueCarrier", "Distance"]},6693111
+{"groupby_columns": ["DepDelay", "CRSArrTime", "Origin", "Dest"]},6686728
+{"groupby_columns": ["DepDelay", "CRSArrTime", "Origin", "Distance"]},6727518
+{"groupby_columns": ["DepDelay", "CRSArrTime", "Dest", "Distance"]},6727072
+{"groupby_columns": ["DepDelay", "UniqueCarrier", "Origin", "Dest"]},1003480
+{"groupby_columns": ["DepDelay", "UniqueCarrier", "Origin", "Distance"]},1047660
+{"groupby_columns": ["DepDelay", "UniqueCarrier", "Dest", "Distance"]},1048389
+{"groupby_columns": ["DepDelay", "Origin", "Dest", "Distance"]},637136
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSDepTime"]},1830575
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSArrTime"]},2592458
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "UniqueCarrier"]},58583
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "Origin"]},546688
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "Dest"]},546609
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "Distance"]},2457099
+{"groupby_columns": ["Month", "DayofMonth", "CRSDepTime", "CRSArrTime"]},7497342
+{"groupby_columns": ["Month", "DayofMonth", "CRSDepTime", "UniqueCarrier"]},2898790
+{"groupby_columns": ["Month", "DayofMonth", "CRSDepTime", "Origin"]},5646930
+{"groupby_columns": ["Month", "DayofMonth", "CRSDepTime", "Dest"]},5767231
+{"groupby_columns": ["Month", "DayofMonth", "CRSDepTime", "Distance"]},8973326
+{"groupby_columns": ["Month", "DayofMonth", "CRSArrTime", "UniqueCarrier"]},4112648
+{"groupby_columns": ["Month", "DayofMonth", "CRSArrTime", "Origin"]},7438261
+{"groupby_columns": ["Month", "DayofMonth", "CRSArrTime", "Dest"]},7363704
+{"groupby_columns": ["Month", "DayofMonth", "CRSArrTime", "Distance"]},9557394
+{"groupby_columns": ["Month", "DayofMonth", "UniqueCarrier", "Origin"]},751558
+{"groupby_columns": ["Month", "DayofMonth", "UniqueCarrier", "Dest"]},751544
+{"groupby_columns": ["Month", "DayofMonth", "UniqueCarrier", "Distance"]},1855841
+{"groupby_columns": ["Month", "DayofMonth", "Origin", "Dest"]},1633935
+{"groupby_columns": ["Month", "DayofMonth", "Origin", "Distance"]},1779583
+{"groupby_columns": ["Month", "DayofMonth", "Dest", "Distance"]},1779636
+{"groupby_columns": ["Month", "DayOfWeek", "CRSDepTime", "CRSArrTime"]},4669645
+{"groupby_columns": ["Month", "DayOfWeek", "CRSDepTime", "UniqueCarrier"]},1218868
+{"groupby_columns": ["Month", "DayOfWeek", "CRSDepTime", "Origin"]},2908314
+{"groupby_columns": ["Month", "DayOfWeek", "CRSDepTime", "Dest"]},3076720
+{"groupby_columns": ["Month", "DayOfWeek", "CRSDepTime", "Distance"]},6622944
+{"groupby_columns": ["Month", "DayOfWeek", "CRSArrTime", "UniqueCarrier"]},1626077
+{"groupby_columns": ["Month", "DayOfWeek", "CRSArrTime", "Origin"]},4228180
+{"groupby_columns": ["Month", "DayOfWeek", "CRSArrTime", "Dest"]},4218476
+{"groupby_columns": ["Month", "DayOfWeek", "CRSArrTime", "Distance"]},7818020
+{"groupby_columns": ["Month", "DayOfWeek", "UniqueCarrier", "Origin"]},223013
+{"groupby_columns": ["Month", "DayOfWeek", "UniqueCarrier", "Dest"]},222592
+{"groupby_columns": ["Month", "DayOfWeek", "UniqueCarrier", "Distance"]},596360
+{"groupby_columns": ["Month", "DayOfWeek", "Origin", "Dest"]},487243
+{"groupby_columns": ["Month", "DayOfWeek", "Origin", "Distance"]},551989
+{"groupby_columns": ["Month", "DayOfWeek", "Dest", "Distance"]},552091
+{"groupby_columns": ["Month", "CRSDepTime", "CRSArrTime", "UniqueCarrier"]},3409778
+{"groupby_columns": ["Month", "CRSDepTime", "CRSArrTime", "Origin"]},4279044
+{"groupby_columns": ["Month", "CRSDepTime", "CRSArrTime", "Dest"]},4276951
+{"groupby_columns": ["Month", "CRSDepTime", "CRSArrTime", "Distance"]},4650796
+{"groupby_columns": ["Month", "CRSDepTime", "UniqueCarrier", "Origin"]},1914326
+{"groupby_columns": ["Month", "CRSDepTime", "UniqueCarrier", "Dest"]},2023161
+{"groupby_columns": ["Month", "CRSDepTime", "UniqueCarrier", "Distance"]},3381801
+{"groupby_columns": ["Month", "CRSDepTime", "Origin", "Dest"]},3317449
+{"groupby_columns": ["Month", "CRSDepTime", "Origin", "Distance"]},3366293
+{"groupby_columns": ["Month", "CRSDepTime", "Dest", "Distance"]},3366971
+{"groupby_columns": ["Month", "CRSArrTime", "UniqueCarrier", "Origin"]},2586921
+{"groupby_columns": ["Month", "CRSArrTime", "UniqueCarrier", "Dest"]},2565879
+{"groupby_columns": ["Month", "CRSArrTime", "UniqueCarrier", "Distance"]},4126545
+{"groupby_columns": ["Month", "CRSArrTime", "Origin", "Dest"]},4124963
+{"groupby_columns": ["Month", "CRSArrTime", "Origin", "Distance"]},4161908
+{"groupby_columns": ["Month", "CRSArrTime", "Dest", "Distance"]},4161457
+{"groupby_columns": ["Month", "UniqueCarrier", "Origin", "Dest"]},214327
+{"groupby_columns": ["Month", "UniqueCarrier", "Origin", "Distance"]},231524
+{"groupby_columns": ["Month", "UniqueCarrier", "Dest", "Distance"]},231574
+{"groupby_columns": ["Month", "Origin", "Dest", "Distance"]},97092
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime"]},6627359
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSDepTime", "UniqueCarrier"]},2217079
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSDepTime", "Origin"]},4623879
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSDepTime", "Dest"]},4774587
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSDepTime", "Distance"]},8415498
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSArrTime", "UniqueCarrier"]},3089483
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSArrTime", "Origin"]},6422287
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSArrTime", "Dest"]},6356181
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSArrTime", "Distance"]},9261876
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "UniqueCarrier", "Origin"]},501667
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "UniqueCarrier", "Dest"]},501283
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "UniqueCarrier", "Distance"]},1282705
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "Origin", "Dest"]},1088875
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "Origin", "Distance"]},1204856
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "Dest", "Distance"]},1204744
+{"groupby_columns": ["DayofMonth", "CRSDepTime", "CRSArrTime", "UniqueCarrier"]},6686856
+{"groupby_columns": ["DayofMonth", "CRSDepTime", "CRSArrTime", "Origin"]},8154249
+{"groupby_columns": ["DayofMonth", "CRSDepTime", "CRSArrTime", "Dest"]},8135578
+{"groupby_columns": ["DayofMonth", "CRSDepTime", "CRSArrTime", "Distance"]},8685918
+{"groupby_columns": ["DayofMonth", "CRSDepTime", "UniqueCarrier", "Origin"]},3908851
+{"groupby_columns": ["DayofMonth", "CRSDepTime", "UniqueCarrier", "Dest"]},4086896
+{"groupby_columns": ["DayofMonth", "CRSDepTime", "UniqueCarrier", "Distance"]},6556360
+{"groupby_columns": ["DayofMonth", "CRSDepTime", "Origin", "Dest"]},6473421
+{"groupby_columns": ["DayofMonth", "CRSDepTime", "Origin", "Distance"]},6544633
+{"groupby_columns": ["DayofMonth", "CRSDepTime", "Dest", "Distance"]},6545086
+{"groupby_columns": ["DayofMonth", "CRSArrTime", "UniqueCarrier", "Origin"]},5213879
+{"groupby_columns": ["DayofMonth", "CRSArrTime", "UniqueCarrier", "Dest"]},5152780
+{"groupby_columns": ["DayofMonth", "CRSArrTime", "UniqueCarrier", "Distance"]},7859657
+{"groupby_columns": ["DayofMonth", "CRSArrTime", "Origin", "Dest"]},7878121
+{"groupby_columns": ["DayofMonth", "CRSArrTime", "Origin", "Distance"]},7927388
+{"groupby_columns": ["DayofMonth", "CRSArrTime", "Dest", "Distance"]},7926338
+{"groupby_columns": ["DayofMonth", "UniqueCarrier", "Origin", "Dest"]},522247
+{"groupby_columns": ["DayofMonth", "UniqueCarrier", "Origin", "Distance"]},564307
+{"groupby_columns": ["DayofMonth", "UniqueCarrier", "Dest", "Distance"]},564445
+{"groupby_columns": ["DayofMonth", "Origin", "Dest", "Distance"]},242843
+{"groupby_columns": ["DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier"]},3836775
+{"groupby_columns": ["DayOfWeek", "CRSDepTime", "CRSArrTime", "Origin"]},5189742
+{"groupby_columns": ["DayOfWeek", "CRSDepTime", "CRSArrTime", "Dest"]},5232313
+{"groupby_columns": ["DayOfWeek", "CRSDepTime", "CRSArrTime", "Distance"]},6054465
+{"groupby_columns": ["DayOfWeek", "CRSDepTime", "UniqueCarrier", "Origin"]},1809449
+{"groupby_columns": ["DayOfWeek", "CRSDepTime", "UniqueCarrier", "Dest"]},1908766
+{"groupby_columns": ["DayOfWeek", "CRSDepTime", "UniqueCarrier", "Distance"]},3453270
+{"groupby_columns": ["DayOfWeek", "CRSDepTime", "Origin", "Dest"]},3304207
+{"groupby_columns": ["DayOfWeek", "CRSDepTime", "Origin", "Distance"]},3383913
+{"groupby_columns": ["DayOfWeek", "CRSDepTime", "Dest", "Distance"]},3385699
+{"groupby_columns": ["DayOfWeek", "CRSArrTime", "UniqueCarrier", "Origin"]},2610197
+{"groupby_columns": ["DayOfWeek", "CRSArrTime", "UniqueCarrier", "Dest"]},2647205
+{"groupby_columns": ["DayOfWeek", "CRSArrTime", "UniqueCarrier", "Distance"]},4744066
+{"groupby_columns": ["DayOfWeek", "CRSArrTime", "Origin", "Dest"]},4648262
+{"groupby_columns": ["DayOfWeek", "CRSArrTime", "Origin", "Distance"]},4730665
+{"groupby_columns": ["DayOfWeek", "CRSArrTime", "Dest", "Distance"]},4730826
+{"groupby_columns": ["DayOfWeek", "UniqueCarrier", "Origin", "Dest"]},140033
+{"groupby_columns": ["DayOfWeek", "UniqueCarrier", "Origin", "Distance"]},152101
+{"groupby_columns": ["DayOfWeek", "UniqueCarrier", "Dest", "Distance"]},152116
+{"groupby_columns": ["DayOfWeek", "Origin", "Dest", "Distance"]},60121
+{"groupby_columns": ["CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin"]},1925970
+{"groupby_columns": ["CRSDepTime", "CRSArrTime", "UniqueCarrier", "Dest"]},1946182
+{"groupby_columns": ["CRSDepTime", "CRSArrTime", "UniqueCarrier", "Distance"]},2195327
+{"groupby_columns": ["CRSDepTime", "CRSArrTime", "Origin", "Dest"]},2133721
+{"groupby_columns": ["CRSDepTime", "CRSArrTime", "Origin", "Distance"]},2155548
+{"groupby_columns": ["CRSDepTime", "CRSArrTime", "Dest", "Distance"]},2155745
+{"groupby_columns": ["CRSDepTime", "UniqueCarrier", "Origin", "Dest"]},1058241
+{"groupby_columns": ["CRSDepTime", "UniqueCarrier", "Origin", "Distance"]},1084278
+{"groupby_columns": ["CRSDepTime", "UniqueCarrier", "Dest", "Distance"]},1084558
+{"groupby_columns": ["CRSDepTime", "Origin", "Dest", "Distance"]},864724
+{"groupby_columns": ["CRSArrTime", "UniqueCarrier", "Origin", "Dest"]},1522511
+{"groupby_columns": ["CRSArrTime", "UniqueCarrier", "Origin", "Distance"]},1554961
+{"groupby_columns": ["CRSArrTime", "UniqueCarrier", "Dest", "Distance"]},1555456
+{"groupby_columns": ["CRSArrTime", "Origin", "Dest", "Distance"]},1280120
+{"groupby_columns": ["UniqueCarrier", "Origin", "Dest", "Distance"]},24744
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSDepTime"]},7348682
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSArrTime"]},8574487
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "UniqueCarrier"]},2181517
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "Origin"]},4736976
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "Dest"]},4753061
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "Distance"]},8310441
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSDepTime", "CRSArrTime"]},9619882
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSDepTime", "UniqueCarrier"]},7918789
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSDepTime", "Origin"]},9357364
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSDepTime", "Dest"]},9313765
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSDepTime", "Distance"]},9867474
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSArrTime", "UniqueCarrier"]},8756555
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSArrTime", "Origin"]},9711531
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSArrTime", "Dest"]},9683415
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSArrTime", "Distance"]},9937047
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "UniqueCarrier", "Origin"]},4632282
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "UniqueCarrier", "Dest"]},4690674
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "UniqueCarrier", "Distance"]},7398334
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "Origin", "Dest"]},7471604
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "Origin", "Distance"]},7548521
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "Dest", "Distance"]},7547745
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSDepTime", "CRSArrTime"]},8889460
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSDepTime", "UniqueCarrier"]},5887998
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSDepTime", "Origin"]},8060460
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSDepTime", "Dest"]},8061387
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSDepTime", "Distance"]},9440040
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSArrTime", "UniqueCarrier"]},7189724
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSArrTime", "Origin"]},8956027
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSArrTime", "Dest"]},8883901
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSArrTime", "Distance"]},9658406
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "UniqueCarrier", "Origin"]},2755209
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "UniqueCarrier", "Dest"]},2854825
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "UniqueCarrier", "Distance"]},5080734
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "Origin", "Dest"]},5077910
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "Origin", "Distance"]},5195173
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "Dest", "Distance"]},5195293
+{"groupby_columns": ["DepDelay", "Month", "CRSDepTime", "CRSArrTime", "UniqueCarrier"]},8315679
+{"groupby_columns": ["DepDelay", "Month", "CRSDepTime", "CRSArrTime", "Origin"]},8801970
+{"groupby_columns": ["DepDelay", "Month", "CRSDepTime", "CRSArrTime", "Dest"]},8781650
+{"groupby_columns": ["DepDelay", "Month", "CRSDepTime", "CRSArrTime", "Distance"]},8900869
+{"groupby_columns": ["DepDelay", "Month", "CRSDepTime", "UniqueCarrier", "Origin"]},6898623
+{"groupby_columns": ["DepDelay", "Month", "CRSDepTime", "UniqueCarrier", "Dest"]},6960230
+{"groupby_columns": ["DepDelay", "Month", "CRSDepTime", "UniqueCarrier", "Distance"]},8361071
+{"groupby_columns": ["DepDelay", "Month", "CRSDepTime", "Origin", "Dest"]},8379887
+{"groupby_columns": ["DepDelay", "Month", "CRSDepTime", "Origin", "Distance"]},8395733
+{"groupby_columns": ["DepDelay", "Month", "CRSDepTime", "Dest", "Distance"]},8394775
+{"groupby_columns": ["DepDelay", "Month", "CRSArrTime", "UniqueCarrier", "Origin"]},7824143
+{"groupby_columns": ["DepDelay", "Month", "CRSArrTime", "UniqueCarrier", "Dest"]},7682201
+{"groupby_columns": ["DepDelay", "Month", "CRSArrTime", "UniqueCarrier", "Distance"]},8737595
+{"groupby_columns": ["DepDelay", "Month", "CRSArrTime", "Origin", "Dest"]},8773071
+{"groupby_columns": ["DepDelay", "Month", "CRSArrTime", "Origin", "Distance"]},8781315
+{"groupby_columns": ["DepDelay", "Month", "CRSArrTime", "Dest", "Distance"]},8780716
+{"groupby_columns": ["DepDelay", "Month", "UniqueCarrier", "Origin", "Dest"]},3269497
+{"groupby_columns": ["DepDelay", "Month", "UniqueCarrier", "Origin", "Distance"]},3360469
+{"groupby_columns": ["DepDelay", "Month", "UniqueCarrier", "Dest", "Distance"]},3362026
+{"groupby_columns": ["DepDelay", "Month", "Origin", "Dest", "Distance"]},2409365
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime"]},9440576
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSDepTime", "UniqueCarrier"]},7273389
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSDepTime", "Origin"]},9020216
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSDepTime", "Dest"]},8978035
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSDepTime", "Distance"]},9778449
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSArrTime", "UniqueCarrier"]},8340401
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSArrTime", "Origin"]},9541935
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSArrTime", "Dest"]},9499357
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSArrTime", "Distance"]},9891032
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "UniqueCarrier", "Origin"]},3928063
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "UniqueCarrier", "Dest"]},4009094
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "UniqueCarrier", "Distance"]},6627342
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "Origin", "Dest"]},6681908
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "Origin", "Distance"]},6777010
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "Dest", "Distance"]},6776026
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSDepTime", "CRSArrTime", "UniqueCarrier"]},9234121
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSDepTime", "CRSArrTime", "Origin"]},9660607
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSDepTime", "CRSArrTime", "Dest"]},9643514
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSDepTime", "CRSArrTime", "Distance"]},9724289
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSDepTime", "UniqueCarrier", "Origin"]},8200486
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSDepTime", "UniqueCarrier", "Dest"]},8169967
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSDepTime", "UniqueCarrier", "Distance"]},9314850
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSDepTime", "Origin", "Dest"]},9345172
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSDepTime", "Origin", "Distance"]},9354644
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSDepTime", "Dest", "Distance"]},9353652
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSArrTime", "UniqueCarrier", "Origin"]},8955767
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSArrTime", "UniqueCarrier", "Dest"]},8817545
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSArrTime", "UniqueCarrier", "Distance"]},9585601
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSArrTime", "Origin", "Dest"]},9626358
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSArrTime", "Origin", "Distance"]},9631741
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSArrTime", "Dest", "Distance"]},9631277
+{"groupby_columns": ["DepDelay", "DayofMonth", "UniqueCarrier", "Origin", "Dest"]},4703597
+{"groupby_columns": ["DepDelay", "DayofMonth", "UniqueCarrier", "Origin", "Distance"]},4800251
+{"groupby_columns": ["DepDelay", "DayofMonth", "UniqueCarrier", "Dest", "Distance"]},4801239
+{"groupby_columns": ["DepDelay", "DayofMonth", "Origin", "Dest", "Distance"]},3673960
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier"]},8285455
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Origin"]},8969764
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Dest"]},8940435
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Distance"]},9139253
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Origin"]},6400926
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Dest"]},6504391
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Distance"]},8178087
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSDepTime", "Origin", "Dest"]},8182952
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSDepTime", "Origin", "Distance"]},8207972
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSDepTime", "Dest", "Distance"]},8207289
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Origin"]},7538467
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Dest"]},7377981
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Distance"]},8826684
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSArrTime", "Origin", "Dest"]},8859665
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSArrTime", "Origin", "Distance"]},8874371
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSArrTime", "Dest", "Distance"]},8873446
+{"groupby_columns": ["DepDelay", "DayOfWeek", "UniqueCarrier", "Origin", "Dest"]},2619643
+{"groupby_columns": ["DepDelay", "DayOfWeek", "UniqueCarrier", "Origin", "Distance"]},2703649
+{"groupby_columns": ["DepDelay", "DayOfWeek", "UniqueCarrier", "Dest", "Distance"]},2705202
+{"groupby_columns": ["DepDelay", "DayOfWeek", "Origin", "Dest", "Distance"]},1864313
+{"groupby_columns": ["DepDelay", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin"]},7304524
+{"groupby_columns": ["DepDelay", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Dest"]},7288954
+{"groupby_columns": ["DepDelay", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Distance"]},7547929
+{"groupby_columns": ["DepDelay", "CRSDepTime", "CRSArrTime", "Origin", "Dest"]},7527286
+{"groupby_columns": ["DepDelay", "CRSDepTime", "CRSArrTime", "Origin", "Distance"]},7540607
+{"groupby_columns": ["DepDelay", "CRSDepTime", "CRSArrTime", "Dest", "Distance"]},7540269
+{"groupby_columns": ["DepDelay", "CRSDepTime", "UniqueCarrier", "Origin", "Dest"]},5973437
+{"groupby_columns": ["DepDelay", "CRSDepTime", "UniqueCarrier", "Origin", "Distance"]},6007611
+{"groupby_columns": ["DepDelay", "CRSDepTime", "UniqueCarrier", "Dest", "Distance"]},6007943
+{"groupby_columns": ["DepDelay", "CRSDepTime", "Origin", "Dest", "Distance"]},5654655
+{"groupby_columns": ["DepDelay", "CRSArrTime", "UniqueCarrier", "Origin", "Dest"]},6971962
+{"groupby_columns": ["DepDelay", "CRSArrTime", "UniqueCarrier", "Origin", "Distance"]},7000221
+{"groupby_columns": ["DepDelay", "CRSArrTime", "UniqueCarrier", "Dest", "Distance"]},6999946
+{"groupby_columns": ["DepDelay", "CRSArrTime", "Origin", "Dest", "Distance"]},6744858
+{"groupby_columns": ["DepDelay", "UniqueCarrier", "Origin", "Dest", "Distance"]},1058066
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime"]},9401810
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "UniqueCarrier"]},6184615
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "Origin"]},8696243
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "Dest"]},8717229
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "Distance"]},9822685
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSArrTime", "UniqueCarrier"]},7698109
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSArrTime", "Origin"]},9459683
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSArrTime", "Dest"]},9416921
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSArrTime", "Distance"]},9929907
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "UniqueCarrier", "Origin"]},2424312
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "UniqueCarrier", "Dest"]},2423932
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "UniqueCarrier", "Distance"]},5214919
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "Origin", "Dest"]},5326024
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "Origin", "Distance"]},5451030
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "Dest", "Distance"]},5450583
+{"groupby_columns": ["Month", "DayofMonth", "CRSDepTime", "CRSArrTime", "UniqueCarrier"]},9277505
+{"groupby_columns": ["Month", "DayofMonth", "CRSDepTime", "CRSArrTime", "Origin"]},9786326
+{"groupby_columns": ["Month", "DayofMonth", "CRSDepTime", "CRSArrTime", "Dest"]},9773633
+{"groupby_columns": ["Month", "DayofMonth", "CRSDepTime", "CRSArrTime", "Distance"]},9861820
+{"groupby_columns": ["Month", "DayofMonth", "CRSDepTime", "UniqueCarrier", "Origin"]},7862041
+{"groupby_columns": ["Month", "DayofMonth", "CRSDepTime", "UniqueCarrier", "Dest"]},7897109
+{"groupby_columns": ["Month", "DayofMonth", "CRSDepTime", "UniqueCarrier", "Distance"]},9470396
+{"groupby_columns": ["Month", "DayofMonth", "CRSDepTime", "Origin", "Dest"]},9487693
+{"groupby_columns": ["Month", "DayofMonth", "CRSDepTime", "Origin", "Distance"]},9498645
+{"groupby_columns": ["Month", "DayofMonth", "CRSDepTime", "Dest", "Distance"]},9497437
+{"groupby_columns": ["Month", "DayofMonth", "CRSArrTime", "UniqueCarrier", "Origin"]},8856822
+{"groupby_columns": ["Month", "DayofMonth", "CRSArrTime", "UniqueCarrier", "Dest"]},8754715
+{"groupby_columns": ["Month", "DayofMonth", "CRSArrTime", "UniqueCarrier", "Distance"]},9758335
+{"groupby_columns": ["Month", "DayofMonth", "CRSArrTime", "Origin", "Dest"]},9789806
+{"groupby_columns": ["Month", "DayofMonth", "CRSArrTime", "Origin", "Distance"]},9795645
+{"groupby_columns": ["Month", "DayofMonth", "CRSArrTime", "Dest", "Distance"]},9795003
+{"groupby_columns": ["Month", "DayofMonth", "UniqueCarrier", "Origin", "Dest"]},3039872
+{"groupby_columns": ["Month", "DayofMonth", "UniqueCarrier", "Origin", "Distance"]},3178419
+{"groupby_columns": ["Month", "DayofMonth", "UniqueCarrier", "Dest", "Distance"]},3178561
+{"groupby_columns": ["Month", "DayofMonth", "Origin", "Dest", "Distance"]},1825515
+{"groupby_columns": ["Month", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier"]},7525443
+{"groupby_columns": ["Month", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Origin"]},8509353
+{"groupby_columns": ["Month", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Dest"]},8483726
+{"groupby_columns": ["Month", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Distance"]},8737428
+{"groupby_columns": ["Month", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Origin"]},5282647
+{"groupby_columns": ["Month", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Dest"]},5425880
+{"groupby_columns": ["Month", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Distance"]},7709062
+{"groupby_columns": ["Month", "DayOfWeek", "CRSDepTime", "Origin", "Dest"]},7691690
+{"groupby_columns": ["Month", "DayOfWeek", "CRSDepTime", "Origin", "Distance"]},7729919
+{"groupby_columns": ["Month", "DayOfWeek", "CRSDepTime", "Dest", "Distance"]},7728704
+{"groupby_columns": ["Month", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Origin"]},6528507
+{"groupby_columns": ["Month", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Dest"]},6398568
+{"groupby_columns": ["Month", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Distance"]},8403411
+{"groupby_columns": ["Month", "DayOfWeek", "CRSArrTime", "Origin", "Dest"]},8449178
+{"groupby_columns": ["Month", "DayOfWeek", "CRSArrTime", "Origin", "Distance"]},8469368
+{"groupby_columns": ["Month", "DayOfWeek", "CRSArrTime", "Dest", "Distance"]},8468331
+{"groupby_columns": ["Month", "DayOfWeek", "UniqueCarrier", "Origin", "Dest"]},1117967
+{"groupby_columns": ["Month", "DayOfWeek", "UniqueCarrier", "Origin", "Distance"]},1196464
+{"groupby_columns": ["Month", "DayOfWeek", "UniqueCarrier", "Dest", "Distance"]},1196646
+{"groupby_columns": ["Month", "DayOfWeek", "Origin", "Dest", "Distance"]},568965
+{"groupby_columns": ["Month", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin"]},4588885
+{"groupby_columns": ["Month", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Dest"]},4577600
+{"groupby_columns": ["Month", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Distance"]},4777315
+{"groupby_columns": ["Month", "CRSDepTime", "CRSArrTime", "Origin", "Dest"]},4764359
+{"groupby_columns": ["Month", "CRSDepTime", "CRSArrTime", "Origin", "Distance"]},4775929
+{"groupby_columns": ["Month", "CRSDepTime", "CRSArrTime", "Dest", "Distance"]},4775548
+{"groupby_columns": ["Month", "CRSDepTime", "UniqueCarrier", "Origin", "Dest"]},3714934
+{"groupby_columns": ["Month", "CRSDepTime", "UniqueCarrier", "Origin", "Distance"]},3747449
+{"groupby_columns": ["Month", "CRSDepTime", "UniqueCarrier", "Dest", "Distance"]},3747546
+{"groupby_columns": ["Month", "CRSDepTime", "Origin", "Dest", "Distance"]},3387057
+{"groupby_columns": ["Month", "CRSArrTime", "UniqueCarrier", "Origin", "Dest"]},4393089
+{"groupby_columns": ["Month", "CRSArrTime", "UniqueCarrier", "Origin", "Distance"]},4417740
+{"groupby_columns": ["Month", "CRSArrTime", "UniqueCarrier", "Dest", "Distance"]},4417640
+{"groupby_columns": ["Month", "CRSArrTime", "Origin", "Dest", "Distance"]},4177807
+{"groupby_columns": ["Month", "UniqueCarrier", "Origin", "Dest", "Distance"]},235064
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier"]},8939503
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Origin"]},9646732
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Dest"]},9629433
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Distance"]},9766394
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Origin"]},7093658
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Dest"]},7167623
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Distance"]},9128787
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSDepTime", "Origin", "Dest"]},9138777
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSDepTime", "Origin", "Distance"]},9157919
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSDepTime", "Dest", "Distance"]},9156711
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Origin"]},8292212
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Dest"]},8162194
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Distance"]},9581946
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSArrTime", "Origin", "Dest"]},9622288
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSArrTime", "Origin", "Distance"]},9631923
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSArrTime", "Dest", "Distance"]},9631363
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "UniqueCarrier", "Origin", "Dest"]},2201790
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "UniqueCarrier", "Origin", "Distance"]},2323836
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "UniqueCarrier", "Dest", "Distance"]},2323748
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "Origin", "Dest", "Distance"]},1238310
+{"groupby_columns": ["DayofMonth", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin"]},8594242
+{"groupby_columns": ["DayofMonth", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Dest"]},8569105
+{"groupby_columns": ["DayofMonth", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Distance"]},8859449
+{"groupby_columns": ["DayofMonth", "CRSDepTime", "CRSArrTime", "Origin", "Dest"]},8853972
+{"groupby_columns": ["DayofMonth", "CRSDepTime", "CRSArrTime", "Origin", "Distance"]},8867851
+{"groupby_columns": ["DayofMonth", "CRSDepTime", "CRSArrTime", "Dest", "Distance"]},8867244
+{"groupby_columns": ["DayofMonth", "CRSDepTime", "UniqueCarrier", "Origin", "Dest"]},7075776
+{"groupby_columns": ["DayofMonth", "CRSDepTime", "UniqueCarrier", "Origin", "Distance"]},7123198
+{"groupby_columns": ["DayofMonth", "CRSDepTime", "UniqueCarrier", "Dest", "Distance"]},7122729
+{"groupby_columns": ["DayofMonth", "CRSDepTime", "Origin", "Dest", "Distance"]},6577090
+{"groupby_columns": ["DayofMonth", "CRSArrTime", "UniqueCarrier", "Origin", "Dest"]},8254388
+{"groupby_columns": ["DayofMonth", "CRSArrTime", "UniqueCarrier", "Origin", "Distance"]},8287936
+{"groupby_columns": ["DayofMonth", "CRSArrTime", "UniqueCarrier", "Dest", "Distance"]},8287732
+{"groupby_columns": ["DayofMonth", "CRSArrTime", "Origin", "Dest", "Distance"]},7950458
+{"groupby_columns": ["DayofMonth", "UniqueCarrier", "Origin", "Dest", "Distance"]},572709
+{"groupby_columns": ["DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin"]},5877619
+{"groupby_columns": ["DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Dest"]},5881230
+{"groupby_columns": ["DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Distance"]},6341909
+{"groupby_columns": ["DayOfWeek", "CRSDepTime", "CRSArrTime", "Origin", "Dest"]},6283556
+{"groupby_columns": ["DayOfWeek", "CRSDepTime", "CRSArrTime", "Origin", "Distance"]},6311869
+{"groupby_columns": ["DayOfWeek", "CRSDepTime", "CRSArrTime", "Dest", "Distance"]},6311880
+{"groupby_columns": ["DayOfWeek", "CRSDepTime", "UniqueCarrier", "Origin", "Dest"]},3915269
+{"groupby_columns": ["DayOfWeek", "CRSDepTime", "UniqueCarrier", "Origin", "Distance"]},3972009
+{"groupby_columns": ["DayOfWeek", "CRSDepTime", "UniqueCarrier", "Dest", "Distance"]},3972536
+{"groupby_columns": ["DayOfWeek", "CRSDepTime", "Origin", "Dest", "Distance"]},3412655
+{"groupby_columns": ["DayOfWeek", "CRSArrTime", "UniqueCarrier", "Origin", "Dest"]},5228539
+{"groupby_columns": ["DayOfWeek", "CRSArrTime", "UniqueCarrier", "Origin", "Distance"]},5284344
+{"groupby_columns": ["DayOfWeek", "CRSArrTime", "UniqueCarrier", "Dest", "Distance"]},5284493
+{"groupby_columns": ["DayOfWeek", "CRSArrTime", "Origin", "Dest", "Distance"]},4761145
+{"groupby_columns": ["DayOfWeek", "UniqueCarrier", "Origin", "Dest", "Distance"]},154574
+{"groupby_columns": ["CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Dest"]},2234197
+{"groupby_columns": ["CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Distance"]},2250367
+{"groupby_columns": ["CRSDepTime", "CRSArrTime", "UniqueCarrier", "Dest", "Distance"]},2250535
+{"groupby_columns": ["CRSDepTime", "CRSArrTime", "Origin", "Dest", "Distance"]},2159070
+{"groupby_columns": ["CRSDepTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},1089554
+{"groupby_columns": ["CRSArrTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},1562025
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime"]},9906186
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "UniqueCarrier"]},9350256
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "Origin"]},9875025
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "Dest"]},9862652
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "Distance"]},9980469
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSArrTime", "UniqueCarrier"]},9584475
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSArrTime", "Origin"]},9946508
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSArrTime", "Dest"]},9938273
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSArrTime", "Distance"]},9991085
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "UniqueCarrier", "Origin"]},7113833
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "UniqueCarrier", "Dest"]},7069249
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "UniqueCarrier", "Distance"]},9185206
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "Origin", "Dest"]},9309558
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "Origin", "Distance"]},9322253
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "Dest", "Distance"]},9322143
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSDepTime", "CRSArrTime", "UniqueCarrier"]},9820673
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSDepTime", "CRSArrTime", "Origin"]},9956419
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSDepTime", "CRSArrTime", "Dest"]},9952632
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSDepTime", "CRSArrTime", "Distance"]},9969385
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSDepTime", "UniqueCarrier", "Origin"]},9704556
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSDepTime", "UniqueCarrier", "Dest"]},9658366
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSDepTime", "UniqueCarrier", "Distance"]},9917767
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSDepTime", "Origin", "Dest"]},9931961
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSDepTime", "Origin", "Distance"]},9932694
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSDepTime", "Dest", "Distance"]},9932407
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSArrTime", "UniqueCarrier", "Origin"]},9843294
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSArrTime", "UniqueCarrier", "Dest"]},9817639
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSArrTime", "UniqueCarrier", "Distance"]},9953393
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSArrTime", "Origin", "Dest"]},9965501
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSArrTime", "Origin", "Distance"]},9966148
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSArrTime", "Dest", "Distance"]},9966087
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "UniqueCarrier", "Origin", "Dest"]},8326373
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "UniqueCarrier", "Origin", "Distance"]},8372106
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "UniqueCarrier", "Dest", "Distance"]},8370708
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "Origin", "Dest", "Distance"]},7592114
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier"]},9463307
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Origin"]},9743275
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Dest"]},9734010
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Distance"]},9774521
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Origin"]},8964912
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Dest"]},8903743
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Distance"]},9600008
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSDepTime", "Origin", "Dest"]},9627766
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSDepTime", "Origin", "Distance"]},9631414
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSDepTime", "Dest", "Distance"]},9630736
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Origin"]},9385896
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Dest"]},9310228
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Distance"]},9718085
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSArrTime", "Origin", "Dest"]},9746913
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSArrTime", "Origin", "Distance"]},9749410
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSArrTime", "Dest", "Distance"]},9749206
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "UniqueCarrier", "Origin", "Dest"]},6289028
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "UniqueCarrier", "Origin", "Distance"]},6372962
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "UniqueCarrier", "Dest", "Distance"]},6372980
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "Origin", "Dest", "Distance"]},5249222
+{"groupby_columns": ["DepDelay", "Month", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin"]},8879544
+{"groupby_columns": ["DepDelay", "Month", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Dest"]},8863868
+{"groupby_columns": ["DepDelay", "Month", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Distance"]},8935402
+{"groupby_columns": ["DepDelay", "Month", "CRSDepTime", "CRSArrTime", "Origin", "Dest"]},8946481
+{"groupby_columns": ["DepDelay", "Month", "CRSDepTime", "CRSArrTime", "Origin", "Distance"]},8949596
+{"groupby_columns": ["DepDelay", "Month", "CRSDepTime", "CRSArrTime", "Dest", "Distance"]},8949151
+{"groupby_columns": ["DepDelay", "Month", "CRSDepTime", "UniqueCarrier", "Origin", "Dest"]},8535000
+{"groupby_columns": ["DepDelay", "Month", "CRSDepTime", "UniqueCarrier", "Origin", "Distance"]},8546950
+{"groupby_columns": ["DepDelay", "Month", "CRSDepTime", "UniqueCarrier", "Dest", "Distance"]},8546072
+{"groupby_columns": ["DepDelay", "Month", "CRSDepTime", "Origin", "Dest", "Distance"]},8405776
+{"groupby_columns": ["DepDelay", "Month", "CRSArrTime", "UniqueCarrier", "Origin", "Dest"]},8836664
+{"groupby_columns": ["DepDelay", "Month", "CRSArrTime", "UniqueCarrier", "Origin", "Distance"]},8843115
+{"groupby_columns": ["DepDelay", "Month", "CRSArrTime", "UniqueCarrier", "Dest", "Distance"]},8842987
+{"groupby_columns": ["DepDelay", "Month", "CRSArrTime", "Origin", "Dest", "Distance"]},8785992
+{"groupby_columns": ["DepDelay", "Month", "UniqueCarrier", "Origin", "Dest", "Distance"]},3385519
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier"]},9744386
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Origin"]},9931147
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Dest"]},9925996
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Distance"]},9948111
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Origin"]},9533286
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Dest"]},9473306
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Distance"]},9857454
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSDepTime", "Origin", "Dest"]},9876776
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSDepTime", "Origin", "Distance"]},9878135
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSDepTime", "Dest", "Distance"]},9877806
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Origin"]},9750610
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Dest"]},9710476
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Distance"]},9918272
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSArrTime", "Origin", "Dest"]},9935666
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSArrTime", "Origin", "Distance"]},9936790
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSArrTime", "Dest", "Distance"]},9936721
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "UniqueCarrier", "Origin", "Dest"]},7705849
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "UniqueCarrier", "Origin", "Distance"]},7765990
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "UniqueCarrier", "Dest", "Distance"]},7764531
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "Origin", "Dest", "Distance"]},6826492
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin"]},9707680
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Dest"]},9694838
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Distance"]},9747283
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSDepTime", "CRSArrTime", "Origin", "Dest"]},9761399
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSDepTime", "CRSArrTime", "Origin", "Distance"]},9763508
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSDepTime", "CRSArrTime", "Dest", "Distance"]},9763220
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSDepTime", "UniqueCarrier", "Origin", "Dest"]},9447139
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSDepTime", "UniqueCarrier", "Origin", "Distance"]},9454977
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSDepTime", "UniqueCarrier", "Dest", "Distance"]},9454182
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSDepTime", "Origin", "Dest", "Distance"]},9361230
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSArrTime", "UniqueCarrier", "Origin", "Dest"]},9665495
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSArrTime", "UniqueCarrier", "Origin", "Distance"]},9670032
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSArrTime", "UniqueCarrier", "Dest", "Distance"]},9670022
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSArrTime", "Origin", "Dest", "Distance"]},9634626
+{"groupby_columns": ["DepDelay", "DayofMonth", "UniqueCarrier", "Origin", "Dest", "Distance"]},4830566
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin"]},9103729
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Dest"]},9078464
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Distance"]},9197192
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Origin", "Dest"]},9206803
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Origin", "Distance"]},9211734
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Dest", "Distance"]},9211269
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Origin", "Dest"]},8408653
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Origin", "Distance"]},8426893
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Dest", "Distance"]},8425895
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSDepTime", "Origin", "Dest", "Distance"]},8222026
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Origin", "Dest"]},8969931
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Origin", "Distance"]},8980795
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Dest", "Distance"]},8980378
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSArrTime", "Origin", "Dest", "Distance"]},8881825
+{"groupby_columns": ["DepDelay", "DayOfWeek", "UniqueCarrier", "Origin", "Dest", "Distance"]},2725456
+{"groupby_columns": ["DepDelay", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Dest"]},7597763
+{"groupby_columns": ["DepDelay", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Distance"]},7608427
+{"groupby_columns": ["DepDelay", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Dest", "Distance"]},7608341
+{"groupby_columns": ["DepDelay", "CRSDepTime", "CRSArrTime", "Origin", "Dest", "Distance"]},7543842
+{"groupby_columns": ["DepDelay", "CRSDepTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},6018093
+{"groupby_columns": ["DepDelay", "CRSArrTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},7007924
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier"]},9827557
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Origin"]},9949131
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Dest"]},9946526
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Distance"]},9973249
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Origin"]},9461574
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Dest"]},9464688
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Distance"]},9920929
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "Origin", "Dest"]},9936614
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "Origin", "Distance"]},9936999
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "Dest", "Distance"]},9936769
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Origin"]},9771557
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Dest"]},9736401
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Distance"]},9961489
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSArrTime", "Origin", "Dest"]},9974043
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSArrTime", "Origin", "Distance"]},9974536
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSArrTime", "Dest", "Distance"]},9974443
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "UniqueCarrier", "Origin", "Dest"]},6980880
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "UniqueCarrier", "Origin", "Distance"]},7060415
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "UniqueCarrier", "Dest", "Distance"]},7060197
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "Origin", "Dest", "Distance"]},5524997
+{"groupby_columns": ["Month", "DayofMonth", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin"]},9847618
+{"groupby_columns": ["Month", "DayofMonth", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Dest"]},9839987
+{"groupby_columns": ["Month", "DayofMonth", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Distance"]},9887366
+{"groupby_columns": ["Month", "DayofMonth", "CRSDepTime", "CRSArrTime", "Origin", "Dest"]},9901717
+{"groupby_columns": ["Month", "DayofMonth", "CRSDepTime", "CRSArrTime", "Origin", "Distance"]},9903407
+{"groupby_columns": ["Month", "DayofMonth", "CRSDepTime", "CRSArrTime", "Dest", "Distance"]},9902942
+{"groupby_columns": ["Month", "DayofMonth", "CRSDepTime", "UniqueCarrier", "Origin", "Dest"]},9636443
+{"groupby_columns": ["Month", "DayofMonth", "CRSDepTime", "UniqueCarrier", "Origin", "Distance"]},9645540
+{"groupby_columns": ["Month", "DayofMonth", "CRSDepTime", "UniqueCarrier", "Dest", "Distance"]},9644667
+{"groupby_columns": ["Month", "DayofMonth", "CRSDepTime", "Origin", "Dest", "Distance"]},9509408
+{"groupby_columns": ["Month", "DayofMonth", "CRSArrTime", "UniqueCarrier", "Origin", "Dest"]},9840431
+{"groupby_columns": ["Month", "DayofMonth", "CRSArrTime", "UniqueCarrier", "Origin", "Distance"]},9844803
+{"groupby_columns": ["Month", "DayofMonth", "CRSArrTime", "UniqueCarrier", "Dest", "Distance"]},9844769
+{"groupby_columns": ["Month", "DayofMonth", "CRSArrTime", "Origin", "Dest", "Distance"]},9799655
+{"groupby_columns": ["Month", "DayofMonth", "UniqueCarrier", "Origin", "Dest", "Distance"]},3213332
+{"groupby_columns": ["Month", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin"]},8703952
+{"groupby_columns": ["Month", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Dest"]},8684875
+{"groupby_columns": ["Month", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Distance"]},8816322
+{"groupby_columns": ["Month", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Origin", "Dest"]},8825555
+{"groupby_columns": ["Month", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Origin", "Distance"]},8831612
+{"groupby_columns": ["Month", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Dest", "Distance"]},8830721
+{"groupby_columns": ["Month", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Origin", "Dest"]},8048027
+{"groupby_columns": ["Month", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Origin", "Distance"]},8073857
+{"groupby_columns": ["Month", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Dest", "Distance"]},8072647
+{"groupby_columns": ["Month", "DayOfWeek", "CRSDepTime", "Origin", "Dest", "Distance"]},7750759
+{"groupby_columns": ["Month", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Origin", "Dest"]},8612622
+{"groupby_columns": ["Month", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Origin", "Distance"]},8627266
+{"groupby_columns": ["Month", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Dest", "Distance"]},8627079
+{"groupby_columns": ["Month", "DayOfWeek", "CRSArrTime", "Origin", "Dest", "Distance"]},8480931
+{"groupby_columns": ["Month", "DayOfWeek", "UniqueCarrier", "Origin", "Dest", "Distance"]},1212534
+{"groupby_columns": ["Month", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Dest"]},4829699
+{"groupby_columns": ["Month", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Distance"]},4838697
+{"groupby_columns": ["Month", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Dest", "Distance"]},4838637
+{"groupby_columns": ["Month", "CRSDepTime", "CRSArrTime", "Origin", "Dest", "Distance"]},4778593
+{"groupby_columns": ["Month", "CRSDepTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},3757044
+{"groupby_columns": ["Month", "CRSArrTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},4424295
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin"]},9745636
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Dest"]},9734278
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Distance"]},9806516
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Origin", "Dest"]},9822208
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Origin", "Distance"]},9824555
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Dest", "Distance"]},9824074
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Origin", "Dest"]},9357986
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Origin", "Distance"]},9372082
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Dest", "Distance"]},9371123
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSDepTime", "Origin", "Dest", "Distance"]},9172302
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Origin", "Dest"]},9705122
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Origin", "Distance"]},9712315
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Dest", "Distance"]},9712403
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSArrTime", "Origin", "Dest", "Distance"]},9638447
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "UniqueCarrier", "Origin", "Dest", "Distance"]},2351546
+{"groupby_columns": ["DayofMonth", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Dest"]},8938268
+{"groupby_columns": ["DayofMonth", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Distance"]},8949290
+{"groupby_columns": ["DayofMonth", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Dest", "Distance"]},8949195
+{"groupby_columns": ["DayofMonth", "CRSDepTime", "CRSArrTime", "Origin", "Dest", "Distance"]},8871639
+{"groupby_columns": ["DayofMonth", "CRSDepTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},7137208
+{"groupby_columns": ["DayofMonth", "CRSArrTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},8296833
+{"groupby_columns": ["DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Dest"]},6432957
+{"groupby_columns": ["DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Distance"]},6454395
+{"groupby_columns": ["DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Dest", "Distance"]},6454522
+{"groupby_columns": ["DayOfWeek", "CRSDepTime", "CRSArrTime", "Origin", "Dest", "Distance"]},6317827
+{"groupby_columns": ["DayOfWeek", "CRSDepTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},3986151
+{"groupby_columns": ["DayOfWeek", "CRSArrTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},5298311
+{"groupby_columns": ["CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},2252371
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier"]},9943004
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Origin"]},9987603
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Dest"]},9986027
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Distance"]},9995459
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Origin"]},9938801
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Dest"]},9930820
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Distance"]},9988769
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "Origin", "Dest"]},9993195
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "Origin", "Distance"]},9993186
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "Dest", "Distance"]},9993164
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Origin"]},9967921
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Dest"]},9960659
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Distance"]},9993567
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSArrTime", "Origin", "Dest"]},9996587
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSArrTime", "Origin", "Distance"]},9996620
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSArrTime", "Dest", "Distance"]},9996633
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "UniqueCarrier", "Origin", "Dest"]},9573150
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "UniqueCarrier", "Origin", "Distance"]},9581910
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "UniqueCarrier", "Dest", "Distance"]},9581561
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "Origin", "Dest", "Distance"]},9340026
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin"]},9961580
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Dest"]},9958767
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Distance"]},9972283
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSDepTime", "CRSArrTime", "Origin", "Dest"]},9978376
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSDepTime", "CRSArrTime", "Origin", "Distance"]},9978678
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSDepTime", "CRSArrTime", "Dest", "Distance"]},9978618
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSDepTime", "UniqueCarrier", "Origin", "Dest"]},9946711
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSDepTime", "UniqueCarrier", "Origin", "Distance"]},9947731
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSDepTime", "UniqueCarrier", "Dest", "Distance"]},9947610
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSDepTime", "Origin", "Dest", "Distance"]},9933956
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSArrTime", "UniqueCarrier", "Origin", "Dest"]},9969745
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSArrTime", "UniqueCarrier", "Origin", "Distance"]},9970293
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSArrTime", "UniqueCarrier", "Dest", "Distance"]},9970323
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSArrTime", "Origin", "Dest", "Distance"]},9966494
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "UniqueCarrier", "Origin", "Dest", "Distance"]},8391528
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin"]},9762947
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Dest"]},9756836
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Distance"]},9785076
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Origin", "Dest"]},9796451
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Origin", "Distance"]},9797583
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Dest", "Distance"]},9797431
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Origin", "Dest"]},9677372
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Origin", "Distance"]},9681033
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Dest", "Distance"]},9680660
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSDepTime", "Origin", "Dest", "Distance"]},9635061
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Origin", "Dest"]},9763024
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Origin", "Distance"]},9765153
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Dest", "Distance"]},9765214
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSArrTime", "Origin", "Dest", "Distance"]},9750679
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "UniqueCarrier", "Origin", "Dest", "Distance"]},6403289
+{"groupby_columns": ["DepDelay", "Month", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Dest"]},8963869
+{"groupby_columns": ["DepDelay", "Month", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Distance"]},8966610
+{"groupby_columns": ["DepDelay", "Month", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Dest", "Distance"]},8966570
+{"groupby_columns": ["DepDelay", "Month", "CRSDepTime", "CRSArrTime", "Origin", "Dest", "Distance"]},8950412
+{"groupby_columns": ["DepDelay", "Month", "CRSDepTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},8550774
+{"groupby_columns": ["DepDelay", "Month", "CRSArrTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},8844971
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin"]},9940213
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Dest"]},9936228
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Distance"]},9952863
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Origin", "Dest"]},9960669
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Origin", "Distance"]},9961121
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Dest", "Distance"]},9961067
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Origin", "Dest"]},9900576
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Origin", "Distance"]},9902348
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Dest", "Distance"]},9902168
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSDepTime", "Origin", "Dest", "Distance"]},9880114
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Origin", "Dest"]},9942796
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Origin", "Distance"]},9943807
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Dest", "Distance"]},9943834
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSArrTime", "Origin", "Dest", "Distance"]},9937390
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "UniqueCarrier", "Origin", "Dest", "Distance"]},7790020
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Dest"]},9772362
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Distance"]},9774317
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Dest", "Distance"]},9774323
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSDepTime", "CRSArrTime", "Origin", "Dest", "Distance"]},9764028
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSDepTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},9457074
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSArrTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},9671148
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Dest"]},9235537
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Distance"]},9239806
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Dest", "Distance"]},9239755
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Origin", "Dest", "Distance"]},9213065
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},8432542
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},8983763
+{"groupby_columns": ["DepDelay", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},7609987
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin"]},9958779
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Dest"]},9957303
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Distance"]},9977274
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Origin", "Dest"]},9986088
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Origin", "Distance"]},9986204
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Dest", "Distance"]},9986121
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Origin", "Dest"]},9963220
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Origin", "Distance"]},9964088
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Dest", "Distance"]},9963968
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "Origin", "Dest", "Distance"]},9939584
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Origin", "Dest"]},9981567
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Origin", "Distance"]},9981959
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Dest", "Distance"]},9981930
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSArrTime", "Origin", "Dest", "Distance"]},9975255
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "UniqueCarrier", "Origin", "Dest", "Distance"]},7097677
+{"groupby_columns": ["Month", "DayofMonth", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Dest"]},9913198
+{"groupby_columns": ["Month", "DayofMonth", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Distance"]},9914672
+{"groupby_columns": ["Month", "DayofMonth", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Dest", "Distance"]},9914668
+{"groupby_columns": ["Month", "DayofMonth", "CRSDepTime", "CRSArrTime", "Origin", "Dest", "Distance"]},9904094
+{"groupby_columns": ["Month", "DayofMonth", "CRSDepTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},9648342
+{"groupby_columns": ["Month", "DayofMonth", "CRSArrTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},9846128
+{"groupby_columns": ["Month", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Dest"]},8863197
+{"groupby_columns": ["Month", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Distance"]},8868280
+{"groupby_columns": ["Month", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Dest", "Distance"]},8868206
+{"groupby_columns": ["Month", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Origin", "Dest", "Distance"]},8833452
+{"groupby_columns": ["Month", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},8081692
+{"groupby_columns": ["Month", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},8631247
+{"groupby_columns": ["Month", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},4839934
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Dest"]},9839987
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Distance"]},9842167
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Dest", "Distance"]},9842155
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Origin", "Dest", "Distance"]},9825709
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},9376468
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},9714457
+{"groupby_columns": ["DayofMonth", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},8950868
+{"groupby_columns": ["DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},6457457
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin"]},9988481
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Dest"]},9987049
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Distance"]},9995912
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Origin", "Dest"]},9997867
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Origin", "Distance"]},9997884
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Dest", "Distance"]},9997882
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Origin", "Dest"]},9995445
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Origin", "Distance"]},9995527
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Dest", "Distance"]},9995515
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "Origin", "Dest", "Distance"]},9993439
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Origin", "Dest"]},9997218
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Origin", "Distance"]},9997256
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Dest", "Distance"]},9997265
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSArrTime", "Origin", "Dest", "Distance"]},9996695
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "UniqueCarrier", "Origin", "Dest", "Distance"]},9587764
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Dest"]},9979766
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Distance"]},9980038
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Dest", "Distance"]},9980036
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSDepTime", "CRSArrTime", "Origin", "Dest", "Distance"]},9978746
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSDepTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},9947978
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSArrTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},9970455
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Dest"]},9801744
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Distance"]},9802760
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Dest", "Distance"]},9802772
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Origin", "Dest", "Distance"]},9797820
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},9681999
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},9765701
+{"groupby_columns": ["DepDelay", "Month", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},8966979
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Dest"]},9962807
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Distance"]},9963264
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Dest", "Distance"]},9963268
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Origin", "Dest", "Distance"]},9961246
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},9902737
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},9944046
+{"groupby_columns": ["DepDelay", "DayofMonth", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},9774530
+{"groupby_columns": ["DepDelay", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},9240390
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Dest"]},9987846
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Distance"]},9987951
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Dest", "Distance"]},9987947
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Origin", "Dest", "Distance"]},9986341
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},9964676
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},9982213
+{"groupby_columns": ["Month", "DayofMonth", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},9914916
+{"groupby_columns": ["Month", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},8868967
+{"groupby_columns": ["DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},9842538
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Dest"]},9998061
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Distance"]},9998081
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Dest", "Distance"]},9998079
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "Origin", "Dest", "Distance"]},9997903
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},9995585
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSArrTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},9997296
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},9980073
+{"groupby_columns": ["DepDelay", "Month", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},9802878
+{"groupby_columns": ["DepDelay", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},9963315
+{"groupby_columns": ["Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},9988017
+{"groupby_columns": ["DepDelay", "Month", "DayofMonth", "DayOfWeek", "CRSDepTime", "CRSArrTime", "UniqueCarrier", "Origin", "Dest", "Distance"]},9998092

@@ -1,0 +1,1 @@
+{'groupby_columns': ['category'], 'aggregations': {'value': 'sum', 'count': 'mean'}, 'filter_condition': "lambda df: df['value_sum'] > 30"}
