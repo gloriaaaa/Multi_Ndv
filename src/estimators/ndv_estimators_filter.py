@@ -304,7 +304,10 @@ def poly_est(L,n,N,fi_sparse,fi,pnet_loaded):
     for t in range(1,L+1):
         M_temp=[]
         for j in range(1,H+1):
-            M_temp.append( comb(n,t)*(j/(N-j))**t)
+            if j >= N:
+                M_temp.append(0.0)
+            else:
+                M_temp.append( comb(n,t)*(j/(N-j))**t)
         M.append(M_temp)
     M=np.array(M)
     M[M<0.001]=0
@@ -389,19 +392,63 @@ class TCBCEstimator:
         
         return L_BC, U_BC
     
+    def compute_L_BC_U_BC(self, d, f1, n, N, sum_f_i_from_2_to_q):
+
+        threshold = n * ((1 - 1/n) ** (n-1))
+        if f1 >= threshold:
+
+            denominator = 1 - (f1/n) ** (1/(n-1))
+            # print(denominator)
+            # print(f"denominator:{denominator}")
+            if denominator <= 0:
+                L_hat = f1 / ((1 - 1/n) ** (n-1))
+            else:
+                L_hat = 1 / denominator
+        else:
+            L_hat = f1 / ((1 - 1/n) ** (n-1))
+        
+        # print(f"L_hat:{L_hat}")
+
+        if N > 1000:
+            U_hat = d / (1 - math.exp(-n/N))
+        else:
+            U_hat = d / (1 - (1 - 1/N) ** n)
+        
+        # print(f"U_hat:{U_hat}")
+
+        L_hat = max(d, min(L_hat, N))  
+        U_hat = max(d, min(U_hat, N))  
+        # print(f"U_hat:{U_hat}")
+
+        L_BC = max(f1, L_hat - sum_f_i_from_2_to_q)
+        U_BC = min( N * f1 / n, U_hat - sum_f_i_from_2_to_q)
+        
+       # L_BC = max(f1, min(L_BC,  self.N))
+        # U_BC = max(f1, min(U_BC,  self.N))
+        
+        return L_BC, U_BC
+
     # def compute_TCBC(self, d, f1, sum_f_i_from_2_to_q):
-    def BC_est(self,fi):
+    def BC_est(self,fi,n=None,N=None):
         if (len(fi)==0):
             return 1
         if(fi[0,0]!=1):
             return sum(fi[:,1])
         else:
-            d= sum(fi[:,1])
-            f1=fi[0,1]
-            sum_f_i_from_2_to_q=d-f1
-            L_BC, U_BC = self.compute_L_BC_U_BC(d, f1, sum_f_i_from_2_to_q)
-            D_BC_est = math.sqrt(L_BC * U_BC) + sum_f_i_from_2_to_q
-            return D_BC_est
+            if n==None:
+                d= sum(fi[:,1])
+                f1=fi[0,1]
+                sum_f_i_from_2_to_q=d-f1
+                L_BC, U_BC = self.compute_L_BC_U_BC(d, f1, sum_f_i_from_2_to_q)
+                D_BC_est = math.sqrt(L_BC * U_BC) + sum_f_i_from_2_to_q
+                return D_BC_est
+            else:
+                d= sum(fi[:,1])
+                f1=fi[0,1]
+                sum_f_i_from_2_to_q=d-f1
+                L_BC, U_BC = self.compute_L_BC_U_BC(d, f1, n, N,sum_f_i_from_2_to_q)
+                D_BC_est = math.sqrt(L_BC * U_BC) + sum_f_i_from_2_to_q
+                return D_BC_est
     
 
     def TCBC_est(self, groupby_cols,fi):

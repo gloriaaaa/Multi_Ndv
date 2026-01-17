@@ -11,6 +11,7 @@ from analyze.load_data import fillna_with_unique_values
 from query.execute_queries import execute_query_from_file,execute_filter_query_from_file,execute_filter_from_file
 from estimators.ndv_estimators_filter import estimate,estimate_filter
 from estimators.ndv_estimators_filter import get_filter_query_data
+from estimators.IQS import estimate_filter_IQS
 if __name__ == "__main__":
     conf=configparser.ConfigParser()
     parser = argparse.ArgumentParser()
@@ -111,4 +112,12 @@ if __name__ == "__main__":
         os.makedirs(est_dir, exist_ok=True)  # 创建 ./parent/child/grandchild
 
         estimate_filter(df,conf.get(args.dataset,"filter_query_withlabel_path"),est_dir,float(conf.get(args.dataset,"sampling_rate")))
+    elif (args.op=='iqs'):
+        df=readcsv(args.dataset,datasetpath)
+        df=fillna_with_unique_values(df)
+        # get_filter_query_data()
+        est_dir=conf.get(args.dataset,"iqs_dir")
+        os.makedirs(est_dir, exist_ok=True)  # 创建 ./parent/child/grandchild
+
+        estimate_filter_IQS(df,conf.get(args.dataset,"filter_query_withlabel_path"),est_dir,float(conf.get(args.dataset,"sampling_rate")))
        
