@@ -43,7 +43,7 @@ def IQSsample(df,query_dict,sampling_rate):
     return frequencies,len(filtered_df),sample_filter_length
 
            
-def estimate_filter_IQS(df,queryfile_path,resultfile_dir,sampling_rate,sampletest_n=1,methods_n=8,sparse_fi_L=7):
+def estimate_filter_IQS(df,queryfile_path,resultfile_dir,sampling_rate,sampletest_n=5,methods_n=8,sparse_fi_L=7):
     # df = pd.read_csv(datafile_path)
     query_and_label=get_filter_query_data(queryfile_path)
     
